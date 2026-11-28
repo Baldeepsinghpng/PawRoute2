@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Grooming & Spa Packages | PawRoute Tallinn</title>
-  <meta name="description" content="Transparent pet grooming packages in Euros (€) in Tallinn, Estonia. Gentle, fear-free care for dogs and cats.">
+  <title>Grooming Packages & Rate Card | PawRoute</title>
+  <meta name="description" content="Transparent mobile pet grooming packages in Indian Rupees (₹) for Chandigarh, Mohali, and Panchkula. Gentle, fear-free care for dogs and cats.">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2.1">
+  <link rel="stylesheet" href="styles.css?v=2.2">
 </head>
 <body>
 
   <!-- Top Demo Banner -->
-  <div class="demo-top-bar" role="status">
-    <div class="container">
-      <span>🐾 <strong>Interactive Demo Active</strong> — This is a portfolio prototype. All grooming bookings and adoption requests are interactive simulations.</span>
+  <div class="demo-top-bar" id="demo-top-bar" role="status">
+    <div class="container demo-top-bar-container">
+      <span>🐾 <strong>Interactive Catalog Preview</strong> — Transparent rate cards for mobile groomers in Indian Rupees (₹). Configurable per business in PawRoute 2.0.</span>
+      <button type="button" class="demo-top-dismiss-btn" id="demo-top-dismiss" aria-label="Dismiss demo banner">✕</button>
     </div>
   </div>
 
@@ -27,27 +28,28 @@
         <a href="index.html" class="logo" aria-label="PawRoute Homepage">
           <div class="logo-icon" aria-hidden="true">🐾</div>
           <div class="logo-text">
-            PawRoute<span>.ee</span>
-            <small class="logo-subline">Adopt & Care • Tallinn</small>
+            PawRoute<span>.in</span>
+            <small class="logo-subline">Mobile Pet Care Operations</small>
           </div>
         </a>
 
         <ul class="nav-links" id="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="adopt.html">Find Pets</a></li>
-          <li><a href="favourites.html">Favourites</a></li>
-          <li><a href="services.html" class="active">Grooming & Spa</a></li>
-          <li><a href="about.html">About & FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="index.html#models">Operating Models</a></li>
+          <li><a href="adopt.html">Pet Profiles CRM</a></li>
+          <li><a href="services.html" class="active">Services & Rates</a></li>
+          <li><a href="booking.html">Dispatch Demo</a></li>
+          <li><a href="about.html">About & Vision</a></li>
+          <li><a href="contact.html">Early Access</a></li>
         </ul>
 
         <div class="header-actions">
-          <a href="favourites.html" class="nav-fav-btn" id="nav-fav-btn" aria-label="View saved favourite pets">
-            <span class="nav-fav-icon" aria-hidden="true">❤️</span>
-            <span class="nav-fav-text">Favourites</span>
+          <a href="favourites.html" class="nav-fav-btn" id="nav-fav-btn" aria-label="View saved pet records">
+            <span class="nav-fav-icon" aria-hidden="true">⭐</span>
+            <span class="nav-fav-text">Saved</span>
             <span class="nav-fav-badge" id="nav-fav-count">0</span>
           </a>
-          <a href="booking.html" class="nav-cta-btn">Book Demo</a>
+          <a href="booking.html" class="nav-cta-btn">Test Dispatch</a>
           <button type="button" class="mobile-toggle" id="mobile-menu-btn" aria-label="Toggle navigation menu">☰</button>
         </div>
       </nav>
@@ -58,14 +60,14 @@
   <section class="page-hero">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="index.html">Home</a> <span>/</span> <span class="current">Grooming & Spa</span>
+        <a href="index.html">Home</a> <span>/</span> <span class="current">Grooming Packages & Rates</span>
       </div>
       <div class="page-hero-tag">
-        <span>🧴</span> Nordic Wellness Care
+        <span>🧴</span> Standardized Mobile Care Menu
       </div>
-      <h1 class="page-hero-title">Salon Packages & Transparent Pricing</h1>
+      <h1 class="page-hero-title">Service Packages & Illustrative Sample Rates</h1>
       <p class="page-hero-subtitle">
-        All prices are clearly stated in <strong>Euros (€)</strong> with no hidden extras. From full scissor styling to soothing oatmeal hydrobaths.
+        Sample service templates illustrated in <strong>Indian Rupees (₹)</strong>. In PawRoute 2.0, each independent mobile groomer configures their own customizable rate cards, durations, and bundled treatments for Chandigarh Tricity.
       </p>
     </div>
   </section>
@@ -73,6 +75,29 @@
   <!-- Services Section -->
   <section class="section-pad">
     <div class="container">
+      
+      <!-- Sample Pricing Disclaimer Banner -->
+      <div style="background: #F8FAFC; border: 1px solid #CBD5E1; border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 16px 20px; margin-bottom: 32px;">
+        <p style="margin: 0; font-size: 0.92rem; color: var(--color-primary); line-height: 1.5;">
+          💡 <strong>Illustrative Sample Pricing:</strong> The rates displayed below (e.g., ₹899 for Essential Bath, ₹1,499 for Full Groom) are sample default templates for demonstration purposes. They do not represent market-validated or fixed rates set by PawRoute. In the production SaaS, grooming business owners retain 100% control over their individual service pricing, add-ons, and recurring discounts.
+        </p>
+      </div>
+
+      <!-- Autoship / Recurring Discount Switcher -->
+      <div class="services-pricing-controls">
+        <div class="pricing-toggle-wrap">
+          <span class="toggle-label-text">Standard Session</span>
+          <label class="switch" for="autoship-pricing-toggle">
+            <input type="checkbox" id="autoship-pricing-toggle" aria-label="Toggle recurring care plan pricing">
+            <span class="slider round"></span>
+          </label>
+          <span class="toggle-label-text"><strong>Recurring Care Plan (Save 15%)</strong></span>
+        </div>
+        <p class="pricing-toggle-hint">
+          Independent groomers use recurring plans (every 4 or 6 weeks) to maintain steady income and keep coats healthy.
+        </p>
+      </div>
+
       <!-- Filter Bar -->
       <div class="services-filter-bar" role="tablist" aria-label="Grooming categories">
         <button type="button" class="filter-btn active" data-category="all">All Services</button>
@@ -89,9 +114,9 @@
       <!-- Update Tip Box -->
       <div class="update-tip-box">
         <div class="update-tip-text">
-          💡 <strong>Want to update salon prices or add a service?</strong> Simply open <code>data/services.js</code> and edit numbers and names in plain English. No code knowledge needed!
+          💡 <strong>Want to customize grooming prices or add a service?</strong> Open <code>data/services.js</code> to adjust numbers, durations, and inclusions in plain English. No coding required!
         </div>
-        <a href="about.html#faq" style="font-size: 0.85rem; font-weight: 700; color: var(--color-accent);">Read Grooming FAQ →</a>
+        <a href="about.html#faq" style="font-size: 0.85rem; font-weight: 700; color: var(--color-accent);">Read Platform FAQ →</a>
       </div>
     </div>
   </section>
@@ -102,40 +127,42 @@
       <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-logo"><span>🐾</span> PawRoute</div>
-          <p>Gentle pet grooming, ethical adoption discovery, and lifetime wellness for dogs, cats, and small pets in Estonia.</p>
+          <p>The mobile-first operations and booking SaaS platform for independent pet groomers and mobile grooming salons in India.</p>
           <div class="footer-badge-list">
-            <span class="footer-mini-badge">🇪🇪 Tallinn, Estonia</span>
-            <span class="footer-mini-badge">EUR (€)</span>
+            <span class="footer-mini-badge">🇮🇳 Chandigarh Tricity Pilot</span>
+            <span class="footer-mini-badge">INR (₹)</span>
           </div>
         </div>
         <div class="footer-col">
-          <h4>Adopt a Companion</h4>
+          <h4>Platform Navigation</h4>
           <ul class="footer-links">
-            <li><a href="adopt.html">Browse Adoptable Pets</a></li>
-            <li><a href="favourites.html">My Saved Favourites</a></li>
-            <li><a href="about.html">Adoption Process</a></li>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="adopt.html">Client Pet Profiles (CRM)</a></li>
+            <li><a href="favourites.html">Saved Client Shortlist</a></li>
+            <li><a href="services.html">Grooming Packages & Pricing</a></li>
+            <li><a href="booking.html">Dispatch Simulator</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Grooming & Salon</h4>
+          <h4>Company & Pilot</h4>
           <ul class="footer-links">
-            <li><a href="services.html">Services & Pricing</a></li>
-            <li><a href="booking.html">Demo Appointment Form</a></li>
-            <li><a href="about.html">Care Promise & FAQ</a></li>
-            <li><a href="contact.html">Location & Hours</a></li>
+            <li><a href="about.html">About PawRoute</a></li>
+            <li><a href="about.html#ai-vision">AI Pet Intelligence Vision</a></li>
+            <li><a href="about.html#faq">Frequently Asked Questions</a></li>
+            <li><a href="contact.html">Early Access & Inquiries</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Website Information</h4>
           <p style="font-size: 0.84rem; color: #A9BCB4; line-height: 1.5; margin-bottom: 12px;">
-            Update pets in <code>data/pets.js</code> and grooming packages in <code>data/services.js</code> in plain English.
+            Update client records in <code>data/pets.js</code> and service catalog rates in <code>data/services.js</code> in plain English.
           </p>
-          <span class="footer-demo-tag">Prototype Version 2.1 (Multi-Page Experience)</span>
+          <span class="footer-demo-tag">PawRoute 2.0 Architectural Prototype</span>
         </div>
       </div>
       <div class="footer-bottom">
-        <div>© 2026 PawRoute Pet Grooming & Adoption. All rights reserved. [Business Placeholder].</div>
-        <div class="footer-demo-tag">Interactive Simulation Only — No Real Legal Adoptions or Transactions Processed</div>
+        <div>© 2026 PawRoute Technologies. All rights reserved. Built for independent pet care businesses in India.</div>
+        <div class="footer-demo-tag">Interactive Platform Prototype — Demonstrating SaaS Operations & Client Workflows</div>
       </div>
     </div>
   </footer>
@@ -143,8 +170,8 @@
   <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
   <!-- Scripts -->
-  <script src="data/services.js?v=2.1"></script>
-  <script src="data/pets.js?v=2.1"></script>
-  <script src="app.js?v=2.1"></script>
+  <script src="data/services.js?v=2.2"></script>
+  <script src="data/pets.js?v=2.2"></script>
+  <script src="app.js?v=2.2"></script>
 </body>
 </html>

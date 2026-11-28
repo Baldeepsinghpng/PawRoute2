@@ -1,10 +1,12 @@
 /**
- * PAWROUTE - Adoptable Pets Dataset
+ * PAWROUTE — Sample Client Pet Profiles Dataset
+ * Illustrative Pet Care Records for Chandigarh Tricity (Chandigarh • Mohali • Panchkula)
  * =====================================================================
- * HOW TO ADD OR UPDATE PETS:
- * 1. To add a new pet, copy one of the blocks below and update the fields.
- * 2. To mark a pet as adopted or fostered, change the "status" field.
- * 3. Images use high-resolution, royalty-free photography with optimized CDN parameters.
+ * NOTICE: These profiles are illustrative sample records created to demonstrate
+ * how mobile pet groomers track owner-reported pet temperament, coat history,
+ * handling sensitivities, and routine care intervals in the PawRoute CRM.
+ * PawRoute is an operational software platform and does not provide or verify
+ * veterinary medical treatments.
  * =====================================================================
  */
 
@@ -13,463 +15,469 @@ const PAWROUTE_PETS = [
     id: "pet-luna-golden",
     name: "Luna",
     species: "dog",
-    breed: "Golden Retriever Mix",
-    age: "2 years",
+    breed: "Golden Retriever",
+    age: "2.5 years",
     ageGroup: "young",
     gender: "Female",
-    size: "Large (24 kg)",
+    size: "Large (26 kg)",
     sizeGroup: "large",
-    status: "Available for Adoption",
-    badge: "Staff Pick",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: true,
-    location: "Tallinn Shelter, Estonia",
-    adoptionFee: 65,
+    location: "Sector 8, Chandigarh",
+    adoptionFee: 1499,
     image: "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=900&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=900&q=80",
       "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=900&q=80",
       "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Gentle soul with a heart of gold. Loves seaside walks in Pirita, belly rubs, and playing fetch.",
-    story: "Luna was rescued by our partner shelter in Harju County after her previous owner relocated abroad. She is remarkably patient, gentle with children, and quickly bonds with anyone offering a kind word. She walks calmly on a leash and knows basic commands including sit, stay, and paw.",
-    tags: ["Gentle", "Kid-Friendly", "Leash Trained", "Cuddle Bug"],
+    summary: "Sample profile: Affectionate Golden Retriever who loves warm hydrobaths and brush-outs. Well-socialized in residential parks.",
+    story: "Sample record for prototype demonstration. Luna represents a typical home-visit client residing in Sector 8, Chandigarh. Enjoys warm coat blowouts and requires routine de-shedding rake brush-outs during seasonal North Indian coat changes.",
+    tags: ["Gentle Handling", "Hydrobath Accustomed", "De-shedding Regular", "Treat Motivated"],
+    lifestyle: ["kid-friendly", "apartment-friendly", "house-with-yard"],
     compatibility: {
-      kids: "Excellent — very patient with children",
-      dogs: "Friendly and playful with other dogs",
-      cats: "Curious but respectful with indoor cats",
-      energy: "Moderate (loves 2 brisk daily walks)",
-      homeType: "Apartment or house with garden"
+      kids: "Calm and friendly around children",
+      dogs: "Sociable with familiar neighborhood dogs",
+      cats: "Non-reactive with indoor household cats",
+      energy: "Moderate (requires daily park walks)",
+      homeType: "Independent floor or ground floor home"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "Thoroughly checked in Oct 2026. Excellent dental and coat health."
+      passport: "Owner-Reported Health Card (Rabies & Annual Boosters Indicated)",
+      vetNotes: "Sample note: Owner reports healthy skin barrier, clean ears, silky double coat. Prefers slow blowout on sensitive back paws."
     }
   },
   {
     id: "pet-milo-tabby",
     name: "Milo",
     species: "cat",
-    breed: "European Shorthair Tabby",
+    breed: "Domestic Shorthair Tabby",
     age: "1.5 years",
     ageGroup: "young",
     gender: "Male",
     size: "Medium (4.2 kg)",
     sizeGroup: "medium",
-    status: "Available for Adoption",
-    badge: "Playful Explorer",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Tallinn Cat Haven, Estonia",
-    adoptionFee: 45,
+    location: "Phase 7, Mohali",
+    adoptionFee: 1299,
     image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80",
       "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Charming purr machine who loves sunny window sills, chasing feather wands, and evening snuggles.",
-    story: "Milo was found as a friendly stray near Kadriorg park. He immediately showed how deeply affectionate he is, purring the moment he is held. Milo is 100% litter-trained and thrives in a warm, indoor environment with plenty of scratching posts and sunbeams.",
-    tags: ["Affectionate", "Litter Trained", "Playful", "Indoor Star"],
+    summary: "Sample profile: Indoor apartment cat who responds best to waterless foam cleanses and gentle face and ear hygiene wipes.",
+    story: "Sample record. Milo represents an indoor cat in Mohali whose guardians prefer low-stress home visits to avoid transit anxiety. Tolerates soft-bristle comb-outs and slow nail trimming when handled patiently in quiet surroundings.",
+    tags: ["Calm Feline", "Waterless Foam", "Quiet Environment", "Indoor Only"],
+    lifestyle: ["apartment-friendly", "first-time-parent"],
     compatibility: {
-      kids: "Great with gentle children",
-      dogs: "Calm around dog-savvy pups",
-      cats: "Enjoys feline companionship",
-      energy: "Moderate (playful bursts followed by deep naps)",
-      homeType: "Comfortable apartment"
+      kids: "Comfortable around calm older kids",
+      dogs: "Prefers dog-free quiet rooms",
+      cats: "Peaceful alongside resident cats",
+      energy: "Low-to-moderate (playful in short bursts)",
+      homeType: "Quiet apartment setting in Phase 7"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "FIV/FeLV negative, vaccinated, treated against parasites."
+      passport: "Owner-Reported Feline Immunization Card",
+      vetNotes: "Sample note: Owner reports clean teeth and ears. Best groomed with waterless foam and quiet voice reassurance."
     }
   },
   {
     id: "pet-jasper-collie",
     name: "Jasper",
     species: "dog",
-    breed: "Border Collie Mix",
+    breed: "Indie Shepherd Mix",
     age: "3 years",
     ageGroup: "adult",
     gender: "Male",
-    size: "Medium (18 kg)",
+    size: "Medium (19 kg)",
     sizeGroup: "medium",
-    status: "Available for Adoption",
-    badge: "Agile & Smart",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Tallinn Foster Network, Estonia",
-    adoptionFee: 65,
+    location: "Sector 14, Panchkula",
+    adoptionFee: 1199,
     image: "https://images.unsplash.com/photo-1503256207526-0d5d80fa2f47?auto=format&fit=crop&w=900&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1503256207526-0d5d80fa2f47?auto=format&fit=crop&w=900&q=80",
       "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Bright, alert, and deeply loyal companion. Ideal for an active owner who loves hiking and agility training.",
-    story: "Jasper came to PawRoute via a rural rescue. He possesses supreme intelligence and loves puzzle toys, fetch, and forest hikes in Kõrvemaa. He responds eagerly to clicker training and positive reinforcement.",
-    tags: ["High Intelligence", "Active Lifestyle", "Quick Learner", "Loyal"],
+    summary: "Sample profile: Alert, active Indie mix with a resilient short coat that benefits from monthly de-shedding baths and paw care.",
+    story: "Sample record. Jasper represents an energetic rescue dog living in Panchkula. His weather-resistant coat stays clean with routine deep baths, and his paw pads benefit from protective balm after outdoor park runs.",
+    tags: ["Resilient Coat", "Bath Friendly", "Active Dog", "Loyal Nature"],
+    lifestyle: ["house-with-yard"],
     compatibility: {
-      kids: "Best with teens or active families",
-      dogs: "Very social with other dogs",
+      kids: "Great with active families",
+      dogs: "Friendly during organized play",
       cats: "High prey drive — best without cats",
-      energy: "High (needs daily mental & physical exercises)",
-      homeType: "Active household, ideally with fenced yard"
+      energy: "High (needs regular mental enrichment)",
+      homeType: "House with enclosed yard or nearby park"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "Athletic build, full health screening completed in Sept 2026."
+      passport: "Owner-Reported Annual Immunization Card",
+      vetNotes: "Sample note: Athletic build, healthy skin barrier, clear eyes. Groomers note he enjoys towel rubdowns."
     }
   },
   {
     id: "pet-cleo-british",
     name: "Cleo",
     species: "cat",
-    breed: "British Shorthair Mix",
+    breed: "Persian Mix",
     age: "4 years",
     ageGroup: "adult",
     gender: "Female",
     size: "Small (3.8 kg)",
     sizeGroup: "small",
-    status: "Available for Adoption",
-    badge: "Calm Royalty",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Tallinn Shelter, Estonia",
-    adoptionFee: 50,
+    location: "Sector 35, Chandigarh",
+    adoptionFee: 1399,
     image: "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=900&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Independent, plush-coated lady who appreciates serene atmospheres, chin scratches, and warm blankets.",
-    story: "Cleo is a dignified cat who spent her early years in a quiet home. She loves sitting next to you while you read or work remotely. She is quiet, well-mannered, and has pristine litter box habits.",
-    tags: ["Quiet Companion", "Low Maintenance", "Gentle", "Litter Trained"],
+    summary: "Sample profile: Plush-coated feline requiring routine sanitary trimming, eye-crease hygiene, and delicate line combing.",
+    story: "Sample record. Cleo represents a long-coated feline client in Sector 35. Due to her dense coat, she benefits from bi-weekly combing sessions and gentle eye hygiene to avoid tear-staining and hair mats.",
+    tags: ["Persian Care", "De-matting Regular", "Eye Hygiene", "Gentle Handler"],
+    lifestyle: ["apartment-friendly"],
     compatibility: {
-      kids: "Prefers calm, older children",
-      dogs: "Prefers quiet homes without energetic dogs",
-      cats: "Peaceful co-existence with calm cats",
-      energy: "Low to moderate (content napping)",
-      homeType: "Quiet apartment or house"
+      kids: "Prefers calm, quiet surroundings",
+      dogs: "Low tolerance for barking dogs",
+      cats: "Peaceful alongside calm cats",
+      energy: "Low (enjoys sunny window cushions)",
+      homeType: "Quiet temperature-controlled apartment"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "In pristine health, clean ears and teeth."
+      passport: "Owner-Reported Feline Health Record",
+      vetNotes: "Sample note: Eye crease cleaning recommended. Dense coat requires wide-tooth metal comb before washing."
     }
   },
   {
     id: "pet-barnaby-frenchie",
     name: "Barnaby",
     species: "dog",
-    breed: "French Bulldog Mix",
-    age: "5 years",
-    ageGroup: "adult",
+    breed: "Pug & Frenchie Mix",
+    age: "2 years",
+    ageGroup: "young",
     gender: "Male",
-    size: "Small (12 kg)",
+    size: "Small (11.5 kg)",
     sizeGroup: "small",
-    status: "Available for Adoption",
-    badge: "Snuggle Champion",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Tallinn Central Shelter, Estonia",
-    adoptionFee: 70,
-    image: "https://images.unsplash.com/photo-1583511655826-05700d52f4d9?auto=format&fit=crop&w=900&q=80",
+    location: "Sector 70, Mohali",
+    adoptionFee: 899,
+    image: "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=900&q=80",
     gallery: [
-      "https://images.unsplash.com/photo-1583511655826-05700d52f4d9?auto=format&fit=crop&w=900&q=80"
+      "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Comedic, gentle, and utterly devoted to his humans. Loves short strolls and long couch naps.",
-    story: "Barnaby is a joyful little fellow with bat ears and a big heart. He gets along with everyone he meets on the street and is a favorite among our grooming staff for his relaxed demeanor in the bath.",
-    tags: ["Apartment Friendly", "Low Barking", "Affectionate", "Couch Potato"],
+    summary: "Sample profile: Compact, joyful companion who requires specialized facial fold cleansing, paw balm, and slow lukewarm baths.",
+    story: "Sample record. Barnaby represents a brachycephalic client in Mohali. Groomers use hypoallergenic wipes for his facial skin folds to avoid moisture redness and apply paw butter to soothe dry pads.",
+    tags: ["Facial Fold Care", "Paw Balm", "Short Coat", "Playful"],
+    lifestyle: ["apartment-friendly", "first-time-parent"],
     compatibility: {
-      kids: "Wonderful with kids of all ages",
-      dogs: "Enjoys dog friends of similar calm temperament",
-      cats: "Completely ignores cats",
-      energy: "Low (happy with two 20-min daily walks)",
-      homeType: "Perfect for city apartments with elevator"
+      kids: "Playful and friendly with kids",
+      dogs: "Gets along well with all sizes",
+      cats: "Curious, respectful of boundaries",
+      energy: "Moderate (short morning and evening walks)",
+      homeType: "Apartment or floor with AC"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "Airway checked, clear breathing, allergy-free coat."
+      passport: "Owner-Reported Immunization Record",
+      vetNotes: "Sample note: Facial fold hygiene required after baths. Keep room well-ventilated during blow-drying."
     }
   },
   {
     id: "pet-freya-husky",
     name: "Freya",
     species: "dog",
-    breed: "Siberian Husky & Shepherd Mix",
-    age: "2.5 years",
-    ageGroup: "young",
+    breed: "Siberian Husky",
+    age: "3.5 years",
+    ageGroup: "adult",
     gender: "Female",
-    size: "Large (22 kg)",
+    size: "Large (23 kg)",
     sizeGroup: "large",
-    status: "Available for Adoption",
-    badge: "Nordic Adventurer",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Harju County Shelter, Estonia",
-    adoptionFee: 65,
+    location: "MDC Sector 4, Panchkula",
+    adoptionFee: 1499,
     image: "https://images.unsplash.com/photo-1605568427561-40dd23c2acea?auto=format&fit=crop&w=900&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1605568427561-40dd23c2acea?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Striking blue eyes with an adventurous spirit. Loves snowy trails and outdoor adventures.",
-    story: "Freya is built for Estonia's brisk winters and loves outdoor activities like hiking and canicross. She is vocal, expressive, and forms deep lifelong bonds with her human pack.",
-    tags: ["Trail Ready", "Vocal & Fun", "Social", "Snow Lover"],
+    summary: "Sample profile: Double-coated Husky who benefits from high-velocity undercoat blowouts to stay cool in North Indian summers.",
+    story: "Sample record. Freya represents an arctic breed in Panchkula. Her heavy double coat sheds heavily in transition seasons. Routine high-velocity blowouts and undercoat rakes keep her cool without ever shaving the guard hairs.",
+    tags: ["Double Coat", "De-shedding Specialist", "Cooling Wash", "Vocal & Friendly"],
+    lifestyle: ["house-with-yard"],
     compatibility: {
-      kids: "Great with active families",
-      dogs: "Pack-oriented, loves canine buddies",
-      cats: "Not recommended for homes with small pets",
-      energy: "High (needs daily cardio / runs)",
-      homeType: "House with secure fenced yard preferred"
+      kids: "Friendly and social with teenagers",
+      dogs: "Pack-oriented, enjoys dog playmates",
+      cats: "Not recommended around cats or small pets",
+      energy: "High (needs energetic morning runs)",
+      homeType: "Spacious house with secure boundary and air conditioning"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "Dense, healthy double coat, joints in top condition."
+      passport: "Owner-Reported Annual Immunization Card",
+      vetNotes: "Sample note: Thick double coat in good condition. Never shave double coat; routine blowouts essential."
     }
   },
   {
     id: "pet-oliver-kitten",
     name: "Oliver",
     species: "cat",
-    breed: "Ginger Tabby",
+    breed: "Domestic Shorthair Kitten",
     age: "6 months",
     ageGroup: "puppy-kitten",
     gender: "Male",
-    size: "Small (2.6 kg)",
+    size: "Small (1.8 kg)",
     sizeGroup: "small",
-    status: "Available for Adoption",
-    badge: "Young & Playful",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Tallinn Foster Home, Estonia",
-    adoptionFee: 45,
-    image: "https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=900&q=80",
+    location: "Sector 10, Chandigarh",
+    adoptionFee: 699,
+    image: "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=900&q=80",
     gallery: [
-      "https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=900&q=80"
+      "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Curious, bouncing orange kitten who turns everything into a game. Super friendly and confident.",
-    story: "Oliver was born in a foster home and has been handled with love since day one. He will climb right into your lap, start purring like a motor, and fall asleep tucked under your chin.",
-    tags: ["Kitten", "Super Friendly", "Curious", "Social Butterfly"],
+    summary: "Sample profile: Young kitten building positive grooming associations through slow handling and gentle claw rounding.",
+    story: "Sample record. Oliver represents a young kitten in Sector 10. Mobile groomers focus on slow handling, gentle ear checks, and rewarding him with lickable treats so future grooming visits remain calm and stress-free.",
+    tags: ["Kitten Care", "Low-Stress Intro", "Claw Tidy", "Gentle Touch"],
+    lifestyle: ["apartment-friendly", "first-time-parent"],
     compatibility: {
-      kids: "Very gentle and playful with children",
-      dogs: "Grew up around foster dogs, very comfortable",
-      cats: "Would love a young feline playmate",
-      energy: "Playful kitten energy with sweet cuddle breaks",
-      homeType: "Any loving home with interactive toys"
+      kids: "Gentle with respectful children",
+      dogs: "Can adapt to calm, trained dogs",
+      cats: "Friendly with kitten playmates",
+      energy: "Playful kitten energy",
+      homeType: "Safe indoor apartment"
     },
     health: {
       vaccinated: true,
-      spayedNeutered: true,
+      spayedNeutered: false,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "Full juvenile vaccination course completed."
+      passport: "Owner-Reported Kitten Vaccination Series",
+      vetNotes: "Sample note: Healthy growth curve, clear eyes. Groomers note positive response to slow handling."
     }
   },
   {
     id: "pet-bella-pip-rabbits",
     name: "Bella & Pip",
     species: "other",
-    breed: "Bonded Holland Lop Pair",
+    breed: "Holland Lop Pair",
     age: "1.5 years",
     ageGroup: "young",
-    gender: "Female & Male",
-    size: "Small (1.8 kg each)",
+    gender: "Pair (M/F)",
+    size: "Small (1.6 kg each)",
     sizeGroup: "small",
-    status: "Available for Adoption",
-    badge: "Bonded Pair",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Tallinn Small Animal Rescue, Estonia",
-    adoptionFee: 50,
+    location: "Sector 21, Panchkula",
+    adoptionFee: 599,
     image: "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=900&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Inseparable fluffy duo seeking a free-roam indoor home together. They groom each other constantly.",
-    story: "Bella (grey) and Pip (fawn) must be adopted together as a bonded pair. They are litter-trained, love fresh Timothy hay, and do adorable 'binkies' (happy bunny leaps) across rugs.",
-    tags: ["Bonded Pair", "Litter Box Trained", "Quiet", "Gentle"],
+    summary: "Sample profile: Bonded rabbit pair booked for periodic dry comb-outs, scent gland checks, and nail filing.",
+    story: "Sample record. Bella and Pip live indoors in Panchkula. Small prey animals require quiet handling without loud blowers. Groomers perform careful soft brush-outs and gentle nail trims on a floor mat.",
+    tags: ["Bonded Pair", "Dry Grooming", "Nail Trim", "Silent Care"],
+    lifestyle: ["apartment-friendly"],
     compatibility: {
-      kids: "Calm children who understand gentle handling",
-      dogs: "Safe with calm, supervised pets",
-      cats: "Safe with gentle, uninterested cats",
-      energy: "Low (crepuscular morning & evening hops)",
-      homeType: "Indoor free-roam or large pen setup"
+      kids: "Gentle supervised interaction only",
+      dogs: "Must be segregated from dogs and cats",
+      cats: "Must be segregated from predator pets",
+      energy: "Gentle hopping & daytime resting",
+      homeType: "Indoor bunny-proofed apartment"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
-      microchipped: true,
-      passport: "Veterinary health cards included",
-      vetNotes: "Both neutered, vaccinated against Myxomatosis and RHD."
+      microchipped: false,
+      passport: "Owner-Reported Small Pet Care Card",
+      vetNotes: "Sample note: Clean scent glands, healthy hay-based diet. Handled strictly with silent dry grooming."
     }
   },
   {
     id: "pet-bruno-shepherd",
     name: "Bruno",
     species: "dog",
-    breed: "German Shepherd Mix",
-    age: "7 years",
-    ageGroup: "senior",
+    breed: "German Shepherd Dog",
+    age: "4 years",
+    ageGroup: "adult",
     gender: "Male",
-    size: "Large (28 kg)",
+    size: "Large (34 kg)",
     sizeGroup: "large",
-    status: "Available for Adoption",
-    badge: "Senior Special",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Tallinn Shelter, Estonia",
-    adoptionFee: 40,
-    image: "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?auto=format&fit=crop&w=900&q=80",
+    location: "Aerocity, Mohali",
+    adoptionFee: 1499,
+    image: "https://images.unsplash.com/photo-1589941013453-ec89f33b5455?auto=format&fit=crop&w=900&q=80",
     gallery: [
-      "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?auto=format&fit=crop&w=900&q=80"
+      "https://images.unsplash.com/photo-1589941013453-ec89f33b5455?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Wise, calm gentleman with impeccable manners. Perfect companion for quiet strolls and quiet evenings.",
-    story: "Bruno is looking for a tranquil retirement home. He never jumps, rarely barks, and simply wants a comfortable bed near his human. Senior pets have so much love to give, and Bruno is proof.",
-    tags: ["Senior Gem", "House Trained", "Gentle Giant", "Mellow"],
+    summary: "Sample profile: Loyal, disciplined German Shepherd benefiting from deep undercoat de-shedding and anti-tick botanical washes.",
+    story: "Sample record. Bruno represents a family companion in Aerocity Mohali. He is very disciplined with handlers who project calm confidence. During humid monsoon weeks, he receives botanical neem rinses and thorough drying to prevent damp skin redness.",
+    tags: ["Disciplined", "De-shedding Regular", "Anti-Tick Wash", "Large Breed"],
+    lifestyle: ["house-with-yard"],
     compatibility: {
-      kids: "Wonderful with older, gentle children",
-      dogs: "Tolerant and calm around other older dogs",
-      cats: "Indifferent and polite",
-      energy: "Low (prefers relaxed, gentle walks)",
-      homeType: "Ground floor or home with minimal stairs"
+      kids: "Protective and gentle with his family",
+      dogs: "Neutral around familiar dogs",
+      cats: "Requires careful supervision around cats",
+      energy: "Moderate-to-high (regular exercise required)",
+      homeType: "Spacious house with garden"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "Senior joint supplement regimen started, very good vitality."
+      passport: "Owner-Reported Canine Immunization Record",
+      vetNotes: "Sample note: Strong athletic build. Owner reports routine tick/flea topical prevention."
     }
   },
   {
     id: "pet-nala-calico",
     name: "Nala",
     species: "cat",
-    breed: "Calico Domestic Shorthair",
+    breed: "Indian Calico Shorthair",
     age: "2 years",
     ageGroup: "young",
     gender: "Female",
-    size: "Medium (3.9 kg)",
+    size: "Medium (3.6 kg)",
     sizeGroup: "medium",
-    status: "Available for Adoption",
-    badge: "Sweet & Chirpy",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Pärnu / Tallinn Partner Shelter",
-    adoptionFee: 45,
-    image: "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=900&q=80",
+    location: "Sector 18, Chandigarh",
+    adoptionFee: 1199,
+    image: "https://images.unsplash.com/photo-1513245543132-31f507417b26?auto=format&fit=crop&w=900&q=80",
     gallery: [
-      "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=900&q=80"
+      "https://images.unsplash.com/photo-1513245543132-31f507417b26?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Gorgeous calico with a sweet chirp greeting. Loves greeting you at the door after work.",
-    story: "Nala is an expressive, social kitty who 'talks' with delicate chirps when breakfast is served. She loves sleeping at the foot of the bed and sitting next to you during movie nights.",
-    tags: ["Talkative", "Social", "Lap Cat", "Litter Trained"],
+    summary: "Sample profile: Calm calico cat comfortable with waterless foam massage, ear cleaning, and careful claw rounding.",
+    story: "Sample record. Nala represents an indoor feline in Sector 18. Her coat is short and sleek; groomers visit her home for stress-free seasonal brushing, gentle paw pad wiping, and ear sanitization.",
+    tags: ["Gentle Feline", "Sleek Coat", "Indoor Star", "Purr Machine"],
+    lifestyle: ["apartment-friendly"],
     compatibility: {
-      kids: "Friendly with kids",
-      dogs: "Accepting of calm dogs with gentle introductions",
-      cats: "Enjoys other friendly cats",
-      energy: "Moderate",
-      homeType: "Cozy apartment or house"
+      kids: "Gentle with all age groups",
+      dogs: "Tolerant of calm indoor dogs",
+      cats: "Enjoys friendly feline company",
+      energy: "Low (enjoys sunny resting spots)",
+      homeType: "Comfortable apartment in Sector 18"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "Spayed, up to date on all immunizations."
+      passport: "Owner-Reported Feline Vaccination Record",
+      vetNotes: "Sample note: Coat has healthy natural shine. Enjoys gentle chin scratches during grooming."
     }
   },
   {
     id: "pet-teddy-poodle",
     name: "Teddy",
     species: "dog",
-    breed: "Miniature Poodle & Terrier Mix",
-    age: "8 months",
-    ageGroup: "puppy-kitten",
+    breed: "Shih Tzu & Poodle Mix",
+    age: "1 year",
+    ageGroup: "young",
     gender: "Male",
-    size: "Small (6.5 kg)",
+    size: "Small (6 kg)",
     sizeGroup: "small",
-    status: "Available for Adoption",
-    badge: "Hypoallergenic Coat",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Tallinn Foster Home, Estonia",
-    adoptionFee: 70,
-    image: "https://images.unsplash.com/photo-1591769225440-811ad7d6eab2?auto=format&fit=crop&w=900&q=80",
+    location: "Sector 68, Mohali",
+    adoptionFee: 1299,
+    image: "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=900&q=80",
     gallery: [
-      "https://images.unsplash.com/photo-1591769225440-811ad7d6eab2?auto=format&fit=crop&w=900&q=80"
+      "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Curled-coat darling with low shedding. Enthusiastic learner who loves agility games and cuddles.",
-    story: "Teddy is an energetic youngster who learns tricks in minutes. Because of his low-shedding coat, he is an excellent candidate for allergy-conscious owners, though he requires regular gentle grooming visits.",
-    tags: ["Low Shedding", "Smart", "Puppy Energy", "Eager Learner"],
+    summary: "Sample profile: Fluffy companion who requires routine hand-scissor styling, sanitary trimming, and paw balm conditioning.",
+    story: "Sample record. Teddy represents a curly-coated client in Mohali. Curly coats tend to develop mats behind ears without routine combing. Receives styled scissor haircuts and tear-stain clearing on a 4-week cadence.",
+    tags: ["Curly Coat", "Scissor Styling", "Sanitary Trim", "Cuddle Bug"],
+    lifestyle: ["apartment-friendly", "first-time-parent"],
     compatibility: {
-      kids: "Loves playing with respectful kids",
-      dogs: "Loves playing tag with other small dogs",
-      cats: "Can be trained to live happily with cats",
-      energy: "Medium to high",
-      homeType: "Apartment or house with active guardians"
+      kids: "Playful and patient with kids",
+      dogs: "Very social in dog parks",
+      cats: "Playful, non-aggressive",
+      energy: "Moderate (bouncy play followed by naps)",
+      homeType: "Apartment or floor in Sector 68"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "Young, healthy, complete puppy vaccination series."
+      passport: "Owner-Reported Vaccination Record",
+      vetNotes: "Sample note: Coat soft and mat-free. Tear-stain management advised; clean muzzle carefully."
     }
   },
   {
     id: "pet-maya-black-cat",
     name: "Maya",
     species: "cat",
-    breed: "Bombay / European Shorthair",
+    breed: "Bombay Cat Mix",
     age: "3 years",
     ageGroup: "adult",
     gender: "Female",
-    size: "Medium (3.6 kg)",
+    size: "Medium (4 kg)",
     sizeGroup: "medium",
-    status: "Available for Adoption",
-    badge: "Mini Panther",
+    status: "Sample Profile",
+    badge: "Sample Record",
     featured: false,
-    location: "Tallinn Shelter, Estonia",
-    adoptionFee: 45,
-    image: "https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?auto=format&fit=crop&w=900&q=80",
+    location: "Sector 9, Chandigarh",
+    adoptionFee: 1199,
+    image: "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=900&q=80",
     gallery: [
-      "https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?auto=format&fit=crop&w=900&q=80"
+      "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=900&q=80"
     ],
-    summary: "Sleek, emerald-eyed mini panther who brings boundless warmth, elegance, and purrs to your home.",
-    story: "Black cats often wait the longest in shelters, but Maya is pure joy. She has a silky coat, loves head scratches between her ears, and makes the softest purr when you talk to her.",
-    tags: ["Silk Coat", "Quiet Love", "Affectionate", "Indoor Cat"],
+    summary: "Sample profile: Sleek, glossy black cat who enjoys warm waterless foam cleanses and gentle comb-outs.",
+    story: "Sample record. Maya represents an observant, quiet feline in Sector 9. Appreciates calm, slow handling. Groomers use silent waterless techniques so she stays relaxed throughout routine coat conditioning and nail clipping.",
+    tags: ["Glossy Coat", "Low-Stress Care", "Quiet Handler", "Calm Nature"],
+    lifestyle: ["apartment-friendly"],
     compatibility: {
-      kids: "Great with all family members",
-      dogs: "Neutral with quiet dogs",
-      cats: "Peaceful with other felines",
-      energy: "Low to moderate",
-      homeType: "Comfortable apartment"
+      kids: "Gentle with thoughtful family members",
+      dogs: "Prefers dog-free quiet rooms",
+      cats: "Peaceful alongside other cats",
+      energy: "Low (loves warm window perches)",
+      homeType: "Tranquil apartment home in Sector 9"
     },
     health: {
       vaccinated: true,
       spayedNeutered: true,
       microchipped: true,
-      passport: "EU Pet Passport included",
-      vetNotes: "Vaccinated, microchipped, blood panel normal."
+      passport: "Owner-Reported Feline Health Card",
+      vetNotes: "Sample note: Glossy fur, clean teeth. Groomer notes calm reaction to silent waterless grooming."
     }
   }
 ];
 
-// Attach to window and PAWROUTE_CONFIG
+// Make available globally on window and export for module environments
 if (typeof window !== "undefined") {
   window.PAWROUTE_PETS = PAWROUTE_PETS;
 }
-if (typeof PAWROUTE_CONFIG !== "undefined") {
-  PAWROUTE_CONFIG.pets = PAWROUTE_PETS;
-} else if (typeof window !== "undefined" && window.PAWROUTE_CONFIG) {
-  window.PAWROUTE_CONFIG.pets = PAWROUTE_PETS;
-}
-
-// Export for Node/testing if applicable
 if (typeof module !== "undefined" && module.exports) {
   module.exports = PAWROUTE_PETS;
 }

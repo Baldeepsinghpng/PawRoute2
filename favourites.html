@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Saved Favourites | PawRoute Estonia</title>
-  <meta name="description" content="View and manage your shortlisted adoptable pets on PawRoute. Saved across sessions for easy comparison.">
+  <title>Saved Client Records | PawRoute</title>
+  <meta name="description" content="Manage your shortlisted high-priority client pet profiles, special care notes, and side-by-side grooming requirements.">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2.1">
+  <link rel="stylesheet" href="styles.css?v=2.2">
 </head>
 <body>
 
   <!-- Top Demo Banner -->
-  <div class="demo-top-bar" role="status">
-    <div class="container">
-      <span>🐾 <strong>Interactive Demo Active</strong> — This is a portfolio prototype. All adoption requests and salon bookings are interactive simulations.</span>
+  <div class="demo-top-bar" id="demo-top-bar" role="status">
+    <div class="container demo-top-bar-container">
+      <span>🐾 <strong>Interactive Shortlist Demo</strong> — Saved pet records persist across browser sessions for fast groomer access on the road.</span>
+      <button type="button" class="demo-top-dismiss-btn" id="demo-top-dismiss" aria-label="Dismiss demo banner">✕</button>
     </div>
   </div>
 
@@ -27,27 +28,28 @@
         <a href="index.html" class="logo" aria-label="PawRoute Homepage">
           <div class="logo-icon" aria-hidden="true">🐾</div>
           <div class="logo-text">
-            PawRoute<span>.ee</span>
-            <small class="logo-subline">Adopt & Care • Tallinn</small>
+            PawRoute<span>.in</span>
+            <small class="logo-subline">Mobile Pet Care Operations</small>
           </div>
         </a>
 
         <ul class="nav-links" id="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="adopt.html">Find Pets</a></li>
-          <li><a href="favourites.html" class="active">Favourites</a></li>
-          <li><a href="services.html">Grooming & Spa</a></li>
-          <li><a href="about.html">About & FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="index.html#models">Operating Models</a></li>
+          <li><a href="adopt.html">Pet Profiles CRM</a></li>
+          <li><a href="services.html">Services & Rates</a></li>
+          <li><a href="booking.html">Dispatch Demo</a></li>
+          <li><a href="about.html">About & Vision</a></li>
+          <li><a href="contact.html">Early Access</a></li>
         </ul>
 
         <div class="header-actions">
-          <a href="favourites.html" class="nav-fav-btn" id="nav-fav-btn" aria-label="View saved favourite pets">
-            <span class="nav-fav-icon" aria-hidden="true">❤️</span>
-            <span class="nav-fav-text">Favourites</span>
+          <a href="favourites.html" class="nav-fav-btn active" id="nav-fav-btn" aria-label="View saved pet records">
+            <span class="nav-fav-icon" aria-hidden="true">⭐</span>
+            <span class="nav-fav-text">Saved</span>
             <span class="nav-fav-badge" id="nav-fav-count">0</span>
           </a>
-          <a href="adopt.html" class="nav-cta-btn">Find a Pet</a>
+          <a href="booking.html" class="nav-cta-btn">Test Dispatch</a>
           <button type="button" class="mobile-toggle" id="mobile-menu-btn" aria-label="Toggle navigation menu">☰</button>
         </div>
       </nav>
@@ -58,14 +60,14 @@
   <section class="page-hero">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="index.html">Home</a> <span>/</span> <span class="current">Favourites</span>
+        <a href="index.html">Home</a> <span>/</span> <span class="current">Saved Client Records</span>
       </div>
       <div class="page-hero-tag">
-        <span>❤️</span> Your Shortlisted Companions
+        <span>⭐</span> High-Care & Frequent Client Shortlist
       </div>
-      <h1 class="page-hero-title">Your Saved Favourites</h1>
+      <h1 class="page-hero-title">Saved Client Pet Records</h1>
       <p class="page-hero-subtitle">
-        Review your favorite rescue animals side-by-side. Your selections are automatically saved in your browser across sessions.
+        Review your saved high-care companions and frequent clients. Profiles saved here allow mobile groomers to quickly pull up behavioral alerts and previous visit notes.
       </p>
     </div>
   </section>
@@ -76,15 +78,15 @@
       <!-- Control Bar -->
       <div class="favourites-control-bar">
         <div class="favourites-count-msg" id="fav-summary-count">
-          Loading saved pets...
+          Loading saved client records...
         </div>
         <button type="button" class="btn-clear-all-favs" id="btn-clear-all-favs" style="display: none;">
-          🗑️ Clear All Saved Favourites
+          🗑️ Clear Saved Shortlist
         </button>
       </div>
 
       <!-- Favourites Grid -->
-      <div class="pets-grid" id="favourites-grid" role="region" aria-label="Saved Favourites">
+      <div class="pets-grid" id="favourites-grid" role="region" aria-label="Saved Client Records">
         <!-- Rendered by app.js -->
       </div>
     </div>
@@ -96,40 +98,42 @@
       <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-logo"><span>🐾</span> PawRoute</div>
-          <p>Gentle pet grooming, ethical adoption discovery, and lifetime wellness for dogs, cats, and small pets in Estonia.</p>
+          <p>The mobile-first operations and booking SaaS platform for independent pet groomers and mobile grooming salons in India.</p>
           <div class="footer-badge-list">
-            <span class="footer-mini-badge">🇪🇪 Tallinn, Estonia</span>
-            <span class="footer-mini-badge">EUR (€)</span>
+            <span class="footer-mini-badge">🇮🇳 Chandigarh Tricity Pilot</span>
+            <span class="footer-mini-badge">INR (₹)</span>
           </div>
         </div>
         <div class="footer-col">
-          <h4>Adopt a Companion</h4>
+          <h4>Platform Navigation</h4>
           <ul class="footer-links">
-            <li><a href="adopt.html">Browse Adoptable Pets</a></li>
-            <li><a href="favourites.html">My Saved Favourites</a></li>
-            <li><a href="about.html">Adoption Process</a></li>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="adopt.html">Client Pet Profiles (CRM)</a></li>
+            <li><a href="favourites.html">Saved Client Shortlist</a></li>
+            <li><a href="services.html">Grooming Packages & Pricing</a></li>
+            <li><a href="booking.html">Dispatch Simulator</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Grooming & Salon</h4>
+          <h4>Company & Pilot</h4>
           <ul class="footer-links">
-            <li><a href="services.html">Services & Pricing</a></li>
-            <li><a href="booking.html">Demo Appointment Form</a></li>
-            <li><a href="about.html">Care Promise & FAQ</a></li>
-            <li><a href="contact.html">Location & Hours</a></li>
+            <li><a href="about.html">About PawRoute</a></li>
+            <li><a href="about.html#ai-vision">AI Pet Intelligence Vision</a></li>
+            <li><a href="about.html#faq">Frequently Asked Questions</a></li>
+            <li><a href="contact.html">Early Access & Inquiries</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Website Information</h4>
           <p style="font-size: 0.84rem; color: #A9BCB4; line-height: 1.5; margin-bottom: 12px;">
-            Open <code>data/pets.js</code> to add pets or <code>data/services.js</code> to edit grooming prices in plain English.
+            Update client records in <code>data/pets.js</code> and service catalog rates in <code>data/services.js</code> in plain English.
           </p>
-          <span class="footer-demo-tag">Prototype Version 2.1 (Multi-Page Experience)</span>
+          <span class="footer-demo-tag">PawRoute 2.0 Architectural Prototype</span>
         </div>
       </div>
       <div class="footer-bottom">
-        <div>© 2026 PawRoute Pet Grooming & Adoption. All rights reserved. [Business Placeholder].</div>
-        <div class="footer-demo-tag">Interactive Simulation Only — No Real Legal Adoptions or Transactions Processed</div>
+        <div>© 2026 PawRoute Technologies. All rights reserved. Built for independent pet care businesses in India.</div>
+        <div class="footer-demo-tag">Interactive Platform Prototype — Demonstrating SaaS Operations & Client Workflows</div>
       </div>
     </div>
   </footer>
@@ -142,97 +146,11 @@
     </div>
   </div>
 
-  <!-- Demo Adoption Application Modal -->
-  <div class="demo-modal-overlay" id="adoption-modal" role="dialog" aria-modal="true" aria-labelledby="adoption-modal-title" tabindex="-1">
-    <div class="demo-modal-card adoption-modal-card">
-      <button type="button" class="modal-close-btn" id="btn-close-adoption-modal" aria-label="Close modal">✕</button>
-      <div id="adoption-form-wrap">
-        <span class="modal-demo-badge">Interactive Demo Application</span>
-        <h3 class="modal-header-title" id="adoption-modal-title">Adopt <span id="adopt-modal-pet-name">Pet</span></h3>
-        <p class="modal-header-desc">
-          Test our adoption inquiry simulation. Submitting renders a visual demonstration receipt.
-        </p>
-        <div class="adopt-pet-strip" id="adopt-pet-strip">
-          <img src="" alt="" id="adopt-strip-img" class="adopt-strip-img">
-          <div>
-            <h4 id="adopt-strip-name">Pet Name</h4>
-            <p id="adopt-strip-details">Breed • Age • Location</p>
-            <span class="adopt-strip-fee" id="adopt-strip-fee">Adoption Fee: €65</span>
-          </div>
-        </div>
-        <form id="demo-adoption-form" class="adoption-form">
-          <input type="hidden" id="adopt-pet-id" value="">
-          <div class="form-layout-grid">
-            <div class="form-group">
-              <label for="adopt-applicant-name">Your Full Name *</label>
-              <input type="text" id="adopt-applicant-name" class="form-input" placeholder="e.g. Kaspar Mägi" required>
-            </div>
-            <div class="form-group">
-              <label for="adopt-applicant-phone">Phone Number * <span class="hint">(Estonian +372)</span></label>
-              <input type="tel" id="adopt-applicant-phone" class="form-input" placeholder="+372 5XXX XXXX" required>
-            </div>
-            <div class="form-group">
-              <label for="adopt-applicant-email">Email Address *</label>
-              <input type="email" id="adopt-applicant-email" class="form-input" placeholder="kaspar@example.ee" required>
-            </div>
-            <div class="form-group">
-              <label for="adopt-home-type">Housing Setup *</label>
-              <select id="adopt-home-type" class="form-select" required>
-                <option value="Apartment with Balcony">Apartment</option>
-                <option value="House with Fenced Yard">House with Fenced Yard</option>
-                <option value="House without Fence">House without Fence</option>
-                <option value="Rural / Farmstead">Rural / Farmstead</option>
-              </select>
-            </div>
-            <div class="form-group form-full-width">
-              <label for="adopt-experience">Experience with Pets *</label>
-              <select id="adopt-experience" class="form-select" required>
-                <option value="First-time pet owner">First-time pet parent</option>
-                <option value="Have owned pets before">Experienced pet parent</option>
-                <option value="Currently have pets in home">Current pet guardian</option>
-              </select>
-            </div>
-            <div class="form-group form-full-width">
-              <label for="adopt-applicant-notes">Tell us about your home & routine</label>
-              <textarea id="adopt-applicant-notes" class="form-textarea" placeholder="Hours pet will be alone, garden details, family members..."></textarea>
-            </div>
-          </div>
-          <div class="form-footer-actions">
-            <div class="form-security-note">🔒 <span>Interactive demonstration — inputs reset upon receipt preview.</span></div>
-            <button type="submit" class="btn-submit-booking">🚀 Submit Demo Application</button>
-          </div>
-        </form>
-      </div>
-
-      <div id="adoption-receipt-wrap" style="display: none;">
-        <span class="modal-demo-badge">Demo Mode Simulation</span>
-        <h3 class="modal-header-title">Adoption Inquiry Preview Generated!</h3>
-        <p class="modal-header-desc">Here is what the applicant and partner shelter would review in production:</p>
-        <div class="modal-receipt-box">
-          <div class="receipt-row"><span class="receipt-label">Application Ref:</span><span class="receipt-val" id="adopt-receipt-ref">ADOPT-EST-0000</span></div>
-          <div class="receipt-row"><span class="receipt-label">Chosen Pet:</span><span class="receipt-val" id="adopt-receipt-pet">Luna</span></div>
-          <div class="receipt-row"><span class="receipt-label">Applicant:</span><span class="receipt-val" id="adopt-receipt-applicant">Kaspar</span></div>
-          <div class="receipt-row"><span class="receipt-label">Housing:</span><span class="receipt-val" id="adopt-receipt-housing">Apartment</span></div>
-          <div class="receipt-row"><span class="receipt-label">Adoption Fee:</span><span class="receipt-val" id="adopt-receipt-fee">€65</span></div>
-        </div>
-        <div class="modal-checklist-box">
-          <h5>Next Steps in a Real Adoption Process:</h5>
-          <ul>
-            <li>Shelter team reviews lifestyle suitability within 48 hours.</li>
-            <li>1-on-1 Meet & Greet arranged at our Tallinn partner rescue facility.</li>
-            <li>Formal transfer of Estonian microchip registry and EU Pet Passport.</li>
-          </ul>
-        </div>
-        <button type="button" class="btn-close-modal" id="btn-close-adoption-receipt">Close Preview & Continue</button>
-      </div>
-    </div>
-  </div>
-
   <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
   <!-- Scripts -->
-  <script src="data/services.js?v=2.1"></script>
-  <script src="data/pets.js?v=2.1"></script>
-  <script src="app.js?v=2.1"></script>
+  <script src="data/services.js?v=2.2"></script>
+  <script src="data/pets.js?v=2.2"></script>
+  <script src="app.js?v=2.2"></script>
 </body>
 </html>

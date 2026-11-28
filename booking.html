@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Book Demo Appointment | PawRoute Tallinn</title>
-  <meta name="description" content="Request a fear-free grooming appointment for your dog or cat at PawRoute Pet Salon in Tallinn, Estonia.">
+  <title>Appointment Booking & Dispatch Simulator | PawRoute</title>
+  <meta name="description" content="Test-drive PawRoute's mobile grooming appointment booking and dispatch simulator for home-visit and van-based operators in Chandigarh, Mohali, and Panchkula.">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2.1">
+  <link rel="stylesheet" href="styles.css?v=2.2">
 </head>
 <body>
 
   <!-- Top Demo Banner -->
-  <div class="demo-top-bar" role="status">
-    <div class="container">
-      <span>🐾 <strong>Interactive Demo Active</strong> — This booking form runs in simulation mode. Submissions generate an instant demo receipt preview without storing data.</span>
+  <div class="demo-top-bar" id="demo-top-bar" role="status">
+    <div class="container demo-top-bar-container">
+      <span>🐾 <strong>Interactive Dispatch Simulator</strong> — Test-drive client appointment requests for Chandigarh, Mohali, and Panchkula. Produces instant simulated dispatch receipts.</span>
+      <button type="button" class="demo-top-dismiss-btn" id="demo-top-dismiss" aria-label="Dismiss demo banner">✕</button>
     </div>
   </div>
 
@@ -27,24 +28,25 @@
         <a href="index.html" class="logo" aria-label="PawRoute Homepage">
           <div class="logo-icon" aria-hidden="true">🐾</div>
           <div class="logo-text">
-            PawRoute<span>.ee</span>
-            <small class="logo-subline">Adopt & Care • Tallinn</small>
+            PawRoute<span>.in</span>
+            <small class="logo-subline">Mobile Pet Care Operations</small>
           </div>
         </a>
 
         <ul class="nav-links" id="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="adopt.html">Find Pets</a></li>
-          <li><a href="favourites.html">Favourites</a></li>
-          <li><a href="services.html">Grooming & Spa</a></li>
-          <li><a href="about.html">About & FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="index.html#models">Operating Models</a></li>
+          <li><a href="adopt.html">Pet Profiles CRM</a></li>
+          <li><a href="services.html">Services & Rates</a></li>
+          <li><a href="booking.html" class="active">Dispatch Demo</a></li>
+          <li><a href="about.html">About & Vision</a></li>
+          <li><a href="contact.html">Early Access</a></li>
         </ul>
 
         <div class="header-actions">
-          <a href="favourites.html" class="nav-fav-btn" id="nav-fav-btn" aria-label="View saved favourite pets">
-            <span class="nav-fav-icon" aria-hidden="true">❤️</span>
-            <span class="nav-fav-text">Favourites</span>
+          <a href="favourites.html" class="nav-fav-btn" id="nav-fav-btn" aria-label="View saved pet records">
+            <span class="nav-fav-icon" aria-hidden="true">⭐</span>
+            <span class="nav-fav-text">Saved</span>
             <span class="nav-fav-badge" id="nav-fav-count">0</span>
           </a>
           <a href="services.html" class="nav-cta-btn">View Services</a>
@@ -58,14 +60,14 @@
   <section class="page-hero">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="index.html">Home</a> <span>/</span> <a href="services.html">Grooming</a> <span>/</span> <span class="current">Book Appointment</span>
+        <a href="index.html">Home</a> <span>/</span> <span class="current">Dispatch & Booking Simulator</span>
       </div>
       <div class="page-hero-tag">
-        <span>📅</span> Interactive Appointment Simulation
+        <span>📅</span> Interactive Dispatch Simulator • Chandigarh Tricity
       </div>
-      <h1 class="page-hero-title">Schedule a Gentle Grooming Visit</h1>
+      <h1 class="page-hero-title">Schedule a Mobile Grooming Visit</h1>
       <p class="page-hero-subtitle">
-        Select a grooming package, preferred time window, and let us know any special care instructions for your pet.
+        Select your operating model (Home-Visit vs Van-Based), choose a grooming package, preferred Tricity locality, and inspect the instant dispatch confirmation preview.
       </p>
     </div>
   </section>
@@ -76,11 +78,11 @@
       <div class="booking-section-wrapper">
         <!-- Prominent Demo Disclaimer Banner -->
         <div class="booking-disclaimer-banner">
-          <div class="booking-disclaimer-icon">⚠️</div>
+          <div class="booking-disclaimer-icon">ℹ️</div>
           <div class="booking-disclaimer-text">
-            <h4>DEMO BOOKING MODE ONLY</h4>
+            <h4>INTERACTIVE PROTOTYPE DEMONSTRATION</h4>
             <p>
-              This is a prototype form for evaluation. <strong>No real customer data is saved</strong>, no payment is collected, and submitting will <strong>not</strong> schedule a live appointment.
+              This is a working frontend prototype for evaluation by mentors, partners, and groomers. Submitting generates an instant visual dispatch confirmation preview. No actual booking is created, no groomer is dispatched, and no payment is processed.
             </p>
           </div>
         </div>
@@ -90,9 +92,24 @@
           <form id="demo-booking-form">
             <div class="form-layout-grid">
               
-              <!-- 1. Pet Species -->
+              <!-- 0. Operating Model Selection -->
               <div class="form-group form-full-width">
-                <label>1. Pet Type <span class="hint">Select dog or cat</span></label>
+                <label>1. Operating Model <span class="hint">Select service format</span></label>
+                <div class="species-selector">
+                  <label class="species-chip">
+                    <input type="radio" name="operating-model" value="Home-Visit" checked>
+                    <span>🏠 Home-Visit Grooming (Portable Kit)</span>
+                  </label>
+                  <label class="species-chip">
+                    <input type="radio" name="operating-model" value="Van-Salon">
+                    <span>🚐 Van-Based Mobile Salon (Curbside)</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- 1. Pet Species -->
+              <div class="form-group">
+                <label>2. Pet Type <span class="hint">Dog or Cat</span></label>
                 <div class="species-selector">
                   <label class="species-chip">
                     <input type="radio" name="pet-species" value="Dog" checked>
@@ -107,19 +124,19 @@
 
               <!-- 2. Pet Name -->
               <div class="form-group">
-                <label for="pet-name">2. Pet Name * <span class="hint">e.g. Bella</span></label>
-                <input type="text" id="pet-name" class="form-input" placeholder="e.g. Bella" required>
+                <label for="pet-name">3. Pet Name * <span class="hint">e.g. Luna</span></label>
+                <input type="text" id="pet-name" class="form-input" placeholder="e.g. Luna" required>
               </div>
 
-              <!-- 3. Breed / Size -->
+              <!-- 3. Breed / Weight -->
               <div class="form-group">
-                <label for="pet-breed">3. Breed or Size <span class="hint">e.g. Golden Retriever (25kg)</span></label>
-                <input type="text" id="pet-breed" class="form-input" placeholder="e.g. French Bulldog (12kg)">
+                <label for="pet-breed">4. Breed & Approx Weight <span class="hint">e.g. Golden Retriever (26 kg)</span></label>
+                <input type="text" id="pet-breed" class="form-input" placeholder="e.g. Shih Tzu (6 kg)">
               </div>
 
               <!-- 4. Service Selection -->
-              <div class="form-group form-full-width">
-                <label for="booking-service">4. Select Grooming Service * <span class="hint">Prices shown in EUR (€)</span></label>
+              <div class="form-group">
+                <label for="booking-service">5. Grooming Package * <span class="hint">Rates in INR (₹)</span></label>
                 <select id="booking-service" class="form-select" required>
                   <option value="">Loading services from data/services.js...</option>
                 </select>
@@ -127,37 +144,56 @@
 
               <!-- 5. Preferred Date -->
               <div class="form-group">
-                <label for="booking-date">5. Preferred Date * <span class="hint">Mon–Sat</span></label>
+                <label for="booking-date">6. Preferred Date * <span class="hint">Daily dispatch</span></label>
                 <input type="date" id="booking-date" class="form-input" required>
               </div>
 
               <!-- 6. Preferred Time Window -->
               <div class="form-group">
-                <label for="booking-time">6. Preferred Time Window *</label>
+                <label for="booking-time">7. Preferred Time Window *</label>
                 <select id="booking-time" class="form-select" required>
-                  <option value="Morning (09:00 - 12:00)">Morning (09:00 – 12:00)</option>
-                  <option value="Afternoon (12:00 - 15:00)">Afternoon (12:00 – 15:00)</option>
-                  <option value="Late Afternoon (15:00 - 18:00)">Late Afternoon (15:00 – 18:00)</option>
-                  <option value="Flexible / Any Time">Flexible / Any time</option>
+                  <option value="Morning Window (08:30 – 11:30)">Morning Window (08:30 – 11:30)</option>
+                  <option value="Midday Window (11:30 – 14:30)">Midday Window (11:30 – 14:30)</option>
+                  <option value="Afternoon Window (14:30 – 17:30)">Afternoon Window (14:30 – 17:30)</option>
+                  <option value="Evening Window (17:30 – 20:00)">Evening Window (17:30 – 20:00)</option>
+                  <option value="Flexible / First Available">Flexible / First Available</option>
                 </select>
               </div>
 
               <!-- 7. Owner Name -->
               <div class="form-group">
-                <label for="owner-name">7. Your Full Name *</label>
-                <input type="text" id="owner-name" class="form-input" placeholder="e.g. Laura Tamm" required>
+                <label for="owner-name">8. Client Full Name *</label>
+                <input type="text" id="owner-name" class="form-input" placeholder="e.g. Harpreet Singh" required>
               </div>
 
               <!-- 8. Owner Phone -->
               <div class="form-group">
-                <label for="owner-phone">8. Phone Number * <span class="hint">Estonian format (+372)</span></label>
-                <input type="tel" id="owner-phone" class="form-input" placeholder="+372 5XXX XXXX" required>
+                <label for="owner-phone">9. WhatsApp Number * <span class="hint">(Indian format +91)</span></label>
+                <input type="tel" id="owner-phone" class="form-input" placeholder="+91 98XXX XXXXX" required>
               </div>
 
-              <!-- 9. Special Notes -->
+              <!-- Locality Selection -->
               <div class="form-group form-full-width">
-                <label for="booking-notes">9. Special Care Notes <span class="hint">Matted hair, sensitive skin, nervous temperament, etc.</span></label>
-                <textarea id="booking-notes" class="form-textarea" placeholder="Tell us anything that will help make your pet comfortable..."></textarea>
+                <label for="booking-locality">10. Tricity Locality / Sector * <span class="hint">For route clustering</span></label>
+                <input type="text" id="booking-locality" class="form-input" placeholder="e.g. Sector 8, Chandigarh / Phase 7, Mohali / Sector 14, Panchkula" required>
+              </div>
+
+              <!-- Recurring Plan Checkbox -->
+              <div class="form-group form-full-width">
+                <label class="checkbox-container">
+                  <input type="checkbox" id="booking-recurring">
+                  <span class="checkmark"></span>
+                  <span class="checkbox-label">
+                    <strong>Schedule on Recurring Care Plan (Save 15%)</strong>
+                    <small style="display: block; color: var(--text-muted); margin-top: 4px;">Locks in your groomer's route every 4 or 6 weeks and maintains coat hygiene.</small>
+                  </span>
+                </label>
+              </div>
+
+              <!-- Special Notes -->
+              <div class="form-group form-full-width">
+                <label for="booking-notes">11. Special Handling & Parking Notes <span class="hint">Temperament quirks, society parking clearance, hot water access...</span></label>
+                <textarea id="booking-notes" class="form-textarea" placeholder="Tell us about sensitive paws, noise anxiety, or gate pass requirements..."></textarea>
               </div>
 
             </div>
@@ -165,10 +201,10 @@
             <!-- Footer Actions -->
             <div class="form-footer-actions">
               <div class="form-security-note">
-                🔒 <span>Interactive demonstration — inputs generate an instant visual demo receipt.</span>
+                🔒 <span>Interactive prototype — generates an instant visual confirmation preview.</span>
               </div>
               <button type="submit" class="btn-submit-booking">
-                🚀 Submit Demo Request
+                🚀 Generate Dispatch Confirmation Preview
               </button>
             </div>
           </form>
@@ -180,46 +216,51 @@
   <!-- Demo Grooming Confirmation Modal -->
   <div class="demo-modal-overlay" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
     <div class="demo-modal-card">
-      <span class="modal-demo-badge">Demo Mode Simulation</span>
-      <h3 class="modal-header-title" id="modal-title">Demo Request Generated!</h3>
+      <span class="modal-demo-badge">Dispatch Confirmation Preview</span>
+      <h3 class="modal-header-title" id="modal-title">Simulated Dispatch Preview Generated</h3>
       <p class="modal-header-desc">
-        Here is what the pet owner would see. <strong>Important:</strong> No real appointment has been booked and no customer data was saved.
+        Prototype Demonstration: No live appointment was booked. This preview simulates the dispatch summary that the pet parent and mobile groomer will review in PawRoute 2.0.
       </p>
 
       <div class="modal-receipt-box">
         <div class="receipt-row">
-          <span class="receipt-label">Demo Reference:</span>
-          <span class="receipt-val" id="receipt-ref">DEMO-0000</span>
+          <span class="receipt-label">Dispatch Ref:</span>
+          <span class="receipt-val" id="receipt-ref">PAW-TRICITY-0000</span>
+        </div>
+        <div class="receipt-row">
+          <span class="receipt-label">Operating Model:</span>
+          <span class="receipt-val" id="receipt-model">Home-Visit Grooming</span>
         </div>
         <div class="receipt-row">
           <span class="receipt-label">Pet Details:</span>
-          <span class="receipt-val" id="receipt-pet">Bella</span>
+          <span class="receipt-val" id="receipt-pet">Luna</span>
         </div>
         <div class="receipt-row">
-          <span class="receipt-label">Requested Service:</span>
-          <span class="receipt-val" id="receipt-service">Complete Dog Grooming</span>
+          <span class="receipt-label">Grooming Package:</span>
+          <span class="receipt-val" id="receipt-service">Complete Mobile Grooming Session</span>
         </div>
         <div class="receipt-row">
-          <span class="receipt-label">Requested Date & Window:</span>
-          <span class="receipt-val" id="receipt-datetime">2026-11-01</span>
+          <span class="receipt-label">Scheduled Window:</span>
+          <span class="receipt-val" id="receipt-datetime">Tomorrow (Morning Window)</span>
         </div>
         <div class="receipt-row">
-          <span class="receipt-label">Contact:</span>
-          <span class="receipt-val" id="receipt-owner">Guest</span>
+          <span class="receipt-label">Client & Locality:</span>
+          <span class="receipt-val" id="receipt-owner">Harpreet Singh</span>
         </div>
         <div class="receipt-row">
-          <span class="receipt-label">Estimated Total:</span>
-          <span class="receipt-val" id="receipt-total">€55</span>
+          <span class="receipt-label">Total Amount:</span>
+          <span class="receipt-val" id="receipt-total">₹1,499</span>
         </div>
       </div>
 
       <div class="modal-checklist-box">
-        <h5>What a Real Production Booking Would Do:</h5>
+        <h5>What PawRoute 2.0 Executes in Production:</h5>
         <ul>
-          <li>Save the customer record securely in a database (e.g. Supabase, PostgreSQL).</li>
-          <li>Check real-time groomer calendar availability (e.g. Google Calendar API).</li>
-          <li>Send an instant confirmation email / SMS to both the pet owner and the salon.</li>
-          <li>Optionally charge a deposit via Estonian bank link or Stripe.</li>
+          <li>Clusters the appointment with neighboring bookings in the same Tricity sector.</li>
+          <li>Sends an instant WhatsApp confirmation with a 1-click Google Calendar add link.</li>
+          <li>For van-based operators, verifies onboard water and fuel capacity before departure.</li>
+          <li>Dispatches automated "Groomer arriving in 15 minutes" WhatsApp notification with live location.</li>
+          <li>Generates instant UPI QR code on service completion for contactless payment.</li>
         </ul>
       </div>
 
@@ -235,40 +276,42 @@
       <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-logo"><span>🐾</span> PawRoute</div>
-          <p>Gentle pet grooming, ethical adoption discovery, and lifetime wellness for dogs, cats, and small pets in Estonia.</p>
+          <p>The mobile-first operations and booking SaaS platform for independent pet groomers and mobile grooming salons in India.</p>
           <div class="footer-badge-list">
-            <span class="footer-mini-badge">🇪🇪 Tallinn, Estonia</span>
-            <span class="footer-mini-badge">EUR (€)</span>
+            <span class="footer-mini-badge">🇮🇳 Chandigarh Tricity Pilot</span>
+            <span class="footer-mini-badge">INR (₹)</span>
           </div>
         </div>
         <div class="footer-col">
-          <h4>Adopt a Companion</h4>
+          <h4>Platform Navigation</h4>
           <ul class="footer-links">
-            <li><a href="adopt.html">Browse Adoptable Pets</a></li>
-            <li><a href="favourites.html">My Saved Favourites</a></li>
-            <li><a href="about.html">Adoption Process</a></li>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="adopt.html">Client Pet Profiles (CRM)</a></li>
+            <li><a href="favourites.html">Saved Client Shortlist</a></li>
+            <li><a href="services.html">Grooming Packages & Pricing</a></li>
+            <li><a href="booking.html">Dispatch Simulator</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Grooming & Salon</h4>
+          <h4>Company & Pilot</h4>
           <ul class="footer-links">
-            <li><a href="services.html">Services & Pricing</a></li>
-            <li><a href="booking.html">Demo Appointment Form</a></li>
-            <li><a href="about.html">Care Promise & FAQ</a></li>
-            <li><a href="contact.html">Location & Hours</a></li>
+            <li><a href="about.html">About PawRoute</a></li>
+            <li><a href="about.html#ai-vision">AI Pet Intelligence Vision</a></li>
+            <li><a href="about.html#faq">Frequently Asked Questions</a></li>
+            <li><a href="contact.html">Early Access & Inquiries</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Website Information</h4>
           <p style="font-size: 0.84rem; color: #A9BCB4; line-height: 1.5; margin-bottom: 12px;">
-            Update pets in <code>data/pets.js</code> and grooming packages in <code>data/services.js</code> in plain English.
+            Update client records in <code>data/pets.js</code> and service catalog rates in <code>data/services.js</code> in plain English.
           </p>
-          <span class="footer-demo-tag">Prototype Version 2.1 (Multi-Page Experience)</span>
+          <span class="footer-demo-tag">PawRoute 2.0 Architectural Prototype</span>
         </div>
       </div>
       <div class="footer-bottom">
-        <div>© 2026 PawRoute Pet Grooming & Adoption. All rights reserved. [Business Placeholder].</div>
-        <div class="footer-demo-tag">Interactive Simulation Only — No Real Legal Adoptions or Transactions Processed</div>
+        <div>© 2026 PawRoute Technologies. All rights reserved. Built for independent pet care businesses in India.</div>
+        <div class="footer-demo-tag">Interactive Platform Prototype — Demonstrating SaaS Operations & Client Workflows</div>
       </div>
     </div>
   </footer>
@@ -276,8 +319,8 @@
   <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
   <!-- Scripts -->
-  <script src="data/services.js?v=2.1"></script>
-  <script src="data/pets.js?v=2.1"></script>
-  <script src="app.js?v=2.1"></script>
+  <script src="data/services.js?v=2.2"></script>
+  <script src="data/pets.js?v=2.2"></script>
+  <script src="app.js?v=2.2"></script>
 </body>
 </html>

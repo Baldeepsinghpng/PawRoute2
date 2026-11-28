@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About PawRoute, Adoption Guide & FAQ | Tallinn, Estonia</title>
-  <meta name="description" content="Learn about PawRoute's ethical pet adoption network, fear-free grooming philosophy, and read frequently asked questions.">
+  <title>About PawRoute — The Modern Mobile Grooming Platform</title>
+  <meta name="description" content="Learn about PawRoute's mission to empower independent mobile pet groomers and van-based salons in India. Starting with Chandigarh, Mohali, and Panchkula.">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2.1">
+  <link rel="stylesheet" href="styles.css?v=2.2">
 </head>
 <body>
 
   <!-- Top Demo Banner -->
-  <div class="demo-top-bar" role="status">
-    <div class="container">
-      <span>🐾 <strong>Interactive Demo Active</strong> — This is a portfolio prototype for pet discovery, adoption matching & grooming in Estonia.</span>
+  <div class="demo-top-bar" id="demo-top-bar" role="status">
+    <div class="container demo-top-bar-container">
+      <span>🐾 <strong>PawRoute 2.0 Product Preview</strong> — Mobile-first operations platform for independent pet grooming businesses in India. Piloting in Chandigarh Tricity.</span>
+      <button type="button" class="demo-top-dismiss-btn" id="demo-top-dismiss" aria-label="Dismiss demo banner">✕</button>
     </div>
   </div>
 
@@ -27,27 +28,28 @@
         <a href="index.html" class="logo" aria-label="PawRoute Homepage">
           <div class="logo-icon" aria-hidden="true">🐾</div>
           <div class="logo-text">
-            PawRoute<span>.ee</span>
-            <small class="logo-subline">Adopt & Care • Tallinn</small>
+            PawRoute<span>.in</span>
+            <small class="logo-subline">Mobile Pet Care Operations</small>
           </div>
         </a>
 
         <ul class="nav-links" id="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="adopt.html">Find Pets</a></li>
-          <li><a href="favourites.html">Favourites</a></li>
-          <li><a href="services.html">Grooming & Spa</a></li>
-          <li><a href="about.html" class="active">About & FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="index.html#models">Operating Models</a></li>
+          <li><a href="adopt.html">Pet Profiles CRM</a></li>
+          <li><a href="services.html">Services & Rates</a></li>
+          <li><a href="booking.html">Dispatch Demo</a></li>
+          <li><a href="about.html" class="active">About & Vision</a></li>
+          <li><a href="contact.html">Early Access</a></li>
         </ul>
 
         <div class="header-actions">
-          <a href="favourites.html" class="nav-fav-btn" id="nav-fav-btn" aria-label="View saved favourite pets">
-            <span class="nav-fav-icon" aria-hidden="true">❤️</span>
-            <span class="nav-fav-text">Favourites</span>
+          <a href="favourites.html" class="nav-fav-btn" id="nav-fav-btn" aria-label="View saved pet records">
+            <span class="nav-fav-icon" aria-hidden="true">⭐</span>
+            <span class="nav-fav-text">Saved</span>
             <span class="nav-fav-badge" id="nav-fav-count">0</span>
           </a>
-          <a href="adopt.html" class="nav-cta-btn">Adopt a Pet</a>
+          <a href="booking.html" class="nav-cta-btn">Test Dispatch</a>
           <button type="button" class="mobile-toggle" id="mobile-menu-btn" aria-label="Toggle navigation menu">☰</button>
         </div>
       </nav>
@@ -58,14 +60,14 @@
   <section class="page-hero">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="index.html">Home</a> <span>/</span> <span class="current">About & FAQ</span>
+        <a href="index.html">Home</a> <span>/</span> <span class="current">About PawRoute</span>
       </div>
       <div class="page-hero-tag">
-        <span>🐾</span> Compassion, Patience & High Standards
+        <span>🐾</span> Purpose-Built for Indian Mobile Pet Care
       </div>
-      <h1 class="page-hero-title">About PawRoute & Adoption Guidelines</h1>
+      <h1 class="page-hero-title">Empowering Mobile Pet Groomers Across India</h1>
       <p class="page-hero-subtitle">
-        We connect vetted shelter animals with loving Nordic homes, and provide gentle grooming spa treatments so every companion thrives.
+        We are building the operating system for India's rapidly growing mobile pet care industry — streamlining routes, pet health records, client communication, and payments.
       </p>
     </div>
   </section>
@@ -74,97 +76,159 @@
   <section class="section-pad">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Our Care Mission</span>
-        <h2 class="section-title">A Lifelong Commitment to Every Pet</h2>
+        <span class="section-tag">Our Founding Purpose</span>
+        <h2 class="section-title">The Realities of Mobile Pet Care in India</h2>
         <p class="section-subtitle">
-          Founded in Tallinn, PawRoute was created to address a critical need: uniting ethical pet adoption with post-adoption coat and skin care. We believe adoption is just day one of a beautiful journey.
+          Pet ownership across Indian urban centers is booming, and demand for home convenience is at an all-time high. Yet independent groomers remain held back by manual tools.
         </p>
       </div>
 
-      <div class="pillars-grid">
+      <div class="about-story-grid">
+        <div class="story-col">
+          <h3 class="story-heading">The Problem: Fragmentation on the Road</h3>
+          <p class="story-text">
+            Today, an independent mobile pet groomer in India runs their entire livelihood on scattered WhatsApp chats, paper notebooks, and mental notes. They spend hours negotiating appointment times, backtracking across city traffic, forgetting which dog is sensitive to clippers, and chasing manual UPI payments.
+          </p>
+          <p class="story-text">
+            For van-based operators, the headaches multiply: managing on-board water tanks, dealing with apartment society gate clearances, noise complaints from diesel generators, and coordinating vehicle maintenance.
+          </p>
+        </div>
+
+        <div class="story-col">
+          <h3 class="story-heading">Our Solution: One Unified Mobile Workspace</h3>
+          <p class="story-text">
+            PawRoute provides independent groomers with an all-in-one software cockpit built directly for mobile workflows. It enables locality-based route clustering (booking proximate appointments in the same sector), complete pet behavioral and styling histories, clear INR rate cards, and automated WhatsApp updates.
+          </p>
+          <p class="story-text">
+            By eliminating operational chaos, groomers can spend more time doing what they love — caring for pets with patience and skill — while expanding their earnings and reputation.
+          </p>
+        </div>
+      </div>
+
+      <!-- Trust Pillars / Architectural Strengths -->
+      <div class="pillars-grid" style="margin-top: 48px;">
         <div class="pillar-card">
-          <span class="pillar-icon">💚</span>
-          <h4 class="pillar-title">Fear-Free Certified</h4>
-          <p class="pillar-desc">We never rush. Whether acclimatizing a rescue pet or grooming a sensitive senior, patience comes first.</p>
+          <span class="pillar-icon">🏠</span>
+          <h4 class="pillar-title">Dual Operating Support</h4>
+          <p class="pillar-desc">Customized workflows whether you carry portable gear into apartments or operate a fully equipped grooming van.</p>
         </div>
         <div class="pillar-card">
-          <span class="pillar-icon">🧴</span>
-          <h4 class="pillar-title">Organic & Pure Shampoos</h4>
-          <p class="pillar-desc">Only paraben-free, hypoallergenic botanical balms designed for harsh northern winter and summer coat changes.</p>
+          <span class="pillar-icon">📍</span>
+          <h4 class="pillar-title">Locality Route Clustering</h4>
+          <p class="pillar-desc">Intelligently clusters bookings in Chandigarh, Mohali, and Panchkula to eliminate cross-city transit delays.</p>
         </div>
         <div class="pillar-card">
-          <span class="pillar-icon">🤝</span>
-          <h4 class="pillar-title">Ethical Rescue Network</h4>
-          <p class="pillar-desc">Partnered with trusted Estonian shelters across Harju County to ensure transparent medical records and loving placements.</p>
+          <span class="pillar-icon">🩺</span>
+          <h4 class="pillar-title">Fear-Free Handling CRM</h4>
+          <p class="pillar-desc">Document pet temperaments, sensitivities, and coat matting history so every session is gentle and stress-free.</p>
         </div>
         <div class="pillar-card">
-          <span class="pillar-icon">💶</span>
-          <h4 class="pillar-title">Transparent Estonian Rates</h4>
-          <p class="pillar-desc">No hidden fees. Every service package and adoption contribution is clearly stated in Euros (€).</p>
+          <span class="pillar-icon">💬</span>
+          <h4 class="pillar-title">WhatsApp-First Workflow</h4>
+          <p class="pillar-desc">Seamless appointment confirmations, 15-minute arrival alerts, and digital grooming report cards via WhatsApp.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- How It Works Section -->
-  <section class="section-pad-alt" id="adoption-process">
+  <section class="section-pad-alt" id="workflow">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Step-by-Step Rehoming</span>
-        <h2 class="section-title">The PawRoute Adoption Process</h2>
+        <span class="section-tag">How PawRoute Works</span>
+        <h2 class="section-title">The Four-Step Daily Operations Cycle</h2>
         <p class="section-subtitle">
-          Our four simple steps to ensure a harmonious match between pet temperament and household environment.
+          How mobile pet groomers use PawRoute to run a predictable, stress-free business day.
         </p>
       </div>
 
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-number">1</div>
-          <div class="step-icon">🔎</div>
-          <h3 class="step-title">1. Search & Favourite</h3>
+          <div class="step-icon">📅</div>
+          <h3 class="step-title">1. Cluster & Schedule</h3>
           <p class="step-desc">
-            Explore verified rescue profiles on our <a href="adopt.html" style="color: var(--color-accent); font-weight: 700;">Find Pets</a> page. Tap the ❤️ heart to build your shortlist.
+            Clients select their preferred window. PawRoute groups nearby bookings in the same Tricity sector to minimize transit time.
           </p>
         </div>
 
         <div class="step-card">
           <div class="step-number">2</div>
           <div class="step-icon">📋</div>
-          <h3 class="step-title">2. Submit Questionnaire</h3>
+          <h3 class="step-title">2. Review Pet Notes</h3>
           <p class="step-desc">
-            Complete a simple lifestyle questionnaire so coordinators can evaluate household fencing, other pets, and work schedules.
+            Before arriving, inspect the pet’s profile for handling alerts, vaccination validity, previous haircut photos, and temperament quirks.
           </p>
         </div>
 
         <div class="step-card">
           <div class="step-number">3</div>
-          <div class="step-icon">🤝</div>
-          <h3 class="step-title">3. 1-on-1 Meet & Greet</h3>
+          <div class="step-icon">🧼</div>
+          <h3 class="step-title">3. Deliver Fear-Free Care</h3>
           <p class="step-desc">
-            Visit our Tallinn partner foster location for a relaxed walk and cuddle session to ensure a genuine personality connection.
+            Perform the session (home-visit or van) following the client’s chosen package, taking photos of coat progress and skin health.
           </p>
         </div>
 
         <div class="step-card">
           <div class="step-number">4</div>
-          <div class="step-icon">🏡</div>
-          <h3 class="step-title">4. Welcome Home</h3>
+          <div class="step-icon">💵</div>
+          <h3 class="step-title">4. Settle & Follow-up</h3>
           <p class="step-desc">
-            Sign the adoption agreement, receive the official EU Pet Passport & microchip registry transfer, and enjoy your welcome grooming bath!
+            Collect payment instantly via UPI QR code, send a digital summary card on WhatsApp, and schedule the next recurring visit.
           </p>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Future AI Vision Section -->
+  <section class="section-pad" id="ai-vision">
+    <div class="container">
+      <div class="ai-vision-box">
+        <div class="ai-vision-content">
+          <div class="ai-vision-tag">🚀 Technology Roadmap</div>
+          <h2 class="ai-vision-title">Looking Ahead: The AI Pet Intelligence Assistant</h2>
+          <p class="ai-vision-desc">
+            Our product roadmap includes an intelligent assistant tailored specifically for mobile pet care. By analyzing historical grooming notes, breed coat characteristics, seasonal North Indian humidity, and pet temperament, it will give groomers proactive guidance before every session.
+          </p>
+          <div class="ai-vision-points">
+            <div class="ai-point">
+              <span class="ai-point-icon">🔍</span>
+              <div>
+                <strong>Proactive Matting & Shedding Predictions</strong>
+                <p>Anticipates coat shedding cycles during seasonal temperature spikes in the Tricity.</p>
+              </div>
+            </div>
+            <div class="ai-point">
+              <span class="ai-point-icon">🩺</span>
+              <div>
+                <strong>Handling & Temperament Guidance</strong>
+                <p>Suggests low-stress desensitization steps based on the pet’s previous session reactions.</p>
+              </div>
+            </div>
+            <div class="ai-point">
+              <span class="ai-point-icon">📊</span>
+              <div>
+                <strong>Personalized Post-Groom Care Summaries</strong>
+                <p>Generates tailored home coat maintenance recommendations for pet parents automatically.</p>
+              </div>
+            </div>
+          </div>
+          <span class="ai-disclaimer-note">Note: The AI Pet Intelligence Assistant is currently in architectural design and planned for Phase 4 deployment.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ Section -->
-  <section class="section-pad" id="faq">
+  <section class="section-pad-alt" id="faq">
     <div class="container">
       <div class="section-head">
         <span class="section-tag">Got Questions?</span>
         <h2 class="section-title">Frequently Asked Questions</h2>
         <p class="section-subtitle">
-          Everything you need to know about adopting, our salon products, and editing the website data files.
+          Everything you need to know about PawRoute's software, pilot scope, and mobile grooming in India.
         </p>
       </div>
 
@@ -180,40 +244,42 @@
       <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-logo"><span>🐾</span> PawRoute</div>
-          <p>Gentle pet grooming, ethical adoption discovery, and lifetime wellness for dogs, cats, and small pets in Estonia.</p>
+          <p>The mobile-first operations and booking SaaS platform for independent pet groomers and mobile grooming salons in India.</p>
           <div class="footer-badge-list">
-            <span class="footer-mini-badge">🇪🇪 Tallinn, Estonia</span>
-            <span class="footer-mini-badge">EUR (€)</span>
+            <span class="footer-mini-badge">🇮🇳 Chandigarh Tricity Pilot</span>
+            <span class="footer-mini-badge">INR (₹)</span>
           </div>
         </div>
         <div class="footer-col">
-          <h4>Adopt a Companion</h4>
+          <h4>Platform Navigation</h4>
           <ul class="footer-links">
-            <li><a href="adopt.html">Browse Adoptable Pets</a></li>
-            <li><a href="favourites.html">My Saved Favourites</a></li>
-            <li><a href="about.html">Adoption Process</a></li>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="adopt.html">Client Pet Profiles (CRM)</a></li>
+            <li><a href="favourites.html">Saved Client Shortlist</a></li>
+            <li><a href="services.html">Grooming Packages & Pricing</a></li>
+            <li><a href="booking.html">Dispatch Simulator</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Grooming & Salon</h4>
+          <h4>Company & Pilot</h4>
           <ul class="footer-links">
-            <li><a href="services.html">Services & Pricing</a></li>
-            <li><a href="booking.html">Demo Appointment Form</a></li>
-            <li><a href="about.html">Care Promise & FAQ</a></li>
-            <li><a href="contact.html">Location & Hours</a></li>
+            <li><a href="about.html">About PawRoute</a></li>
+            <li><a href="about.html#ai-vision">AI Pet Intelligence Vision</a></li>
+            <li><a href="about.html#faq">Frequently Asked Questions</a></li>
+            <li><a href="contact.html">Early Access & Inquiries</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Website Information</h4>
           <p style="font-size: 0.84rem; color: #A9BCB4; line-height: 1.5; margin-bottom: 12px;">
-            Update pets in <code>data/pets.js</code> and grooming packages in <code>data/services.js</code> in plain English.
+            Update client records in <code>data/pets.js</code> and service catalog rates in <code>data/services.js</code> in plain English.
           </p>
-          <span class="footer-demo-tag">Prototype Version 2.1 (Multi-Page Experience)</span>
+          <span class="footer-demo-tag">PawRoute 2.0 Architectural Prototype</span>
         </div>
       </div>
       <div class="footer-bottom">
-        <div>© 2026 PawRoute Pet Grooming & Adoption. All rights reserved. [Business Placeholder].</div>
-        <div class="footer-demo-tag">Interactive Simulation Only — No Real Legal Adoptions or Transactions Processed</div>
+        <div>© 2026 PawRoute Technologies. All rights reserved. Built for independent pet care businesses in India.</div>
+        <div class="footer-demo-tag">Interactive Platform Prototype — Demonstrating SaaS Operations & Client Workflows</div>
       </div>
     </div>
   </footer>
@@ -221,8 +287,8 @@
   <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
   <!-- Scripts -->
-  <script src="data/services.js?v=2.1"></script>
-  <script src="data/pets.js?v=2.1"></script>
-  <script src="app.js?v=2.1"></script>
+  <script src="data/services.js?v=2.2"></script>
+  <script src="data/pets.js?v=2.2"></script>
+  <script src="app.js?v=2.2"></script>
 </body>
 </html>

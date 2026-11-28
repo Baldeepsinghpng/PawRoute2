@@ -1,186 +1,198 @@
 /**
- * PAWROUTE - Configuration & Services Data
+ * PAWROUTE — Configuration & Services Dataset
+ * Early-Stage SaaS Platform for Independent Mobile Pet Groomers in India
+ * Pilot Focus: Chandigarh Tricity (Chandigarh • Mohali • Panchkula)
  * =====================================================================
- * HOW TO UPDATE SERVICES & PRICES:
- * 1. To change a price, simply update the "price" number below (e.g. 55 -> 60).
- * 2. To change a name or description, edit the text inside the quotes "".
- * 3. To add a new service, copy one of the existing blocks and paste it inside the list.
- * 4. The website will automatically update its display and booking options!
+ * NOTICE: The service packages and pricing below are illustrative sample
+ * configurations created for prototype demonstration. In production, each
+ * independent mobile pet groomer and salon configures their own rates,
+ * package inclusions, and service territory.
  * =====================================================================
  */
 
 const PAWROUTE_CONFIG = {
-  // Business & Salon Details (Placeholders for Estonia)
+  // Business & Pilot Operations Details
   salon: {
-    name: "PawRoute Pet Grooming",
-    tagline: "Gentle, stress-free grooming for dogs and cats in Estonia",
-    city: "Tallinn, Estonia",
-    serviceArea: "Tallinn & Harju County [Service Area Placeholder]",
-    address: "[Tornimäe 5, Kesklinn, Tallinn 10145, Estonia]",
-    phone: "[+372 5123 4567]",
-    email: "[tere@pawroute.ee]",
-    registrationNumber: "[Reg: 12345678 - Placeholder]",
-    currency: "€",
-    currencyCode: "EUR",
-    openingHours: "Mon – Sat: 09:00 – 18:00 (Sun: Closed)",
-    emergencyContact: "[+372 5999 8888]"
+    name: "PawRoute",
+    tagline: "The smarter way to run a mobile pet grooming business in India",
+    city: "Chandigarh Tricity",
+    serviceArea: "Chandigarh, Mohali & Panchkula (Pilot Focus Area)",
+    address: "Early-Stage Prototype • Chandigarh Tricity Pilot",
+    phone: "contact@pawroute.in (Email Support)",
+    tollFree: "Early Access Program",
+    email: "contact@pawroute.in",
+    registrationNumber: "Early-Stage Prototype Preview • Not Yet Live Commercial Service",
+    currency: "₹",
+    currencyCode: "INR",
+    openingHours: "Standard Dispatch Windows: 8:30 AM – 7:30 PM",
+    emergencyContact: "Direct Emergency Vet Directory (In-App Concept)"
   },
 
-  // Services & Pricing List
+  // Illustrative Service Packages (Sample Configurable Menu)
   // Categories: "dogs", "cats", "addons"
+  // Note: All rates are sample estimates for prototype review.
   services: [
     {
       id: "dog-full-groom",
-      name: "Complete Dog Grooming",
+      name: "Complete Mobile Grooming Session",
       category: "dogs",
-      badge: "Most Popular",
-      price: 55,
+      badge: "Sample Package",
+      price: 1499,
+      autoshipPrice: 1299,
       duration: "approx. 90-120 min",
-      shortDescription: "A full head-to-tail pampering session tailored to your dog's breed and coat type.",
+      shortDescription: "Sample comprehensive grooming session tailored for home-visit setups and mobile grooming vans.",
       included: [
-        "Warm organic hydrobath & double shampoo",
-        "Gentle blow-dry & full coat brush-out",
-        "Breed-standard or custom hand-scissor haircut",
-        "Nail clipping & paw-pad balm",
-        "Ear cleaning & refreshing coat mist"
+        "Warm water hydrobath or gentle cleansing organic wash",
+        "High-velocity blow-dry & thorough coat de-shedding",
+        "Breed-standard haircut or hygienic sanitary trim",
+        "Nail clipping & soothing organic paw-pad butter",
+        "Ear cleansing & refreshing natural coat mist"
       ]
     },
     {
       id: "dog-bath-brush",
-      name: "Bath, De-Shed & Tidy",
+      name: "Essential Bath & De-Shed",
       category: "dogs",
-      badge: "Essential Care",
-      price: 35,
+      badge: "Sample Package",
+      price: 899,
+      autoshipPrice: 764,
       duration: "approx. 60 min",
-      shortDescription: "Ideal for short-haired breeds or in-between full grooming visits to remove loose hair.",
+      shortDescription: "Sample maintenance wash for regular coat upkeep, post-walk cleaning, and dust removal.",
       included: [
-        "Deep-cleansing hypoallergenic bath",
-        "De-shedding coat treatment",
-        "High-velocity blow dry",
-        "Face & sanitary hygiene trim",
-        "Nail trim & ear check"
+        "Deep-cleansing hypoallergenic neem and aloe vera bath",
+        "High-velocity blow-dry to release loose undercoat",
+        "Sanitary, paw, and facial eye-clearing tidy",
+        "Precision nail trim & outer ear check",
+        "Leave-in botanical conditioning mist"
       ]
     },
     {
       id: "puppy-intro",
-      name: "Puppy First-Groom Experience",
+      name: "Puppy First-Groom Gentle Intro",
       category: "dogs",
-      badge: "Gentle Intro",
-      price: 28,
+      badge: "Sample Package",
+      price: 699,
+      autoshipPrice: 594,
       duration: "approx. 45 min",
-      shortDescription: "A slow, fear-free introduction to grooming sounds, water, and tools for puppies up to 6 months.",
+      shortDescription: "Sample calm, low-stress introduction to water, blowers, and handling for puppies up to 6 months.",
       included: [
-        "Lukewarm soothing bath & gentle dry",
-        "Face, paw, and sanitary trim",
-        "Nail tip rounding",
-        "Positive reinforcement & play breaks",
-        "First groom milestone certificate"
+        "Lukewarm soothing tearless bath & gentle towel dry",
+        "Face, paw, and sanitary hygiene trim",
+        "Nail tip rounding and smoothing",
+        "Positive reinforcement with treat intervals",
+        "Milestone grooming summary card for pet parents"
       ]
     },
     {
       id: "cat-groom",
-      name: "Gentle Cat Grooming",
+      name: "Quiet Feline Spa & Coat Care",
       category: "cats",
-      badge: "Low-Stress",
-      price: 50,
+      badge: "Sample Package",
+      price: 1299,
+      autoshipPrice: 1104,
       duration: "approx. 60-75 min",
-      shortDescription: "Quiet, patience-first grooming specialized for feline temperaments without harsh restraints.",
+      shortDescription: "Sample low-stress feline grooming specialized for sensitive cats, conducted in a calm setting.",
       included: [
-        "Waterless foam cleanse or warm cat-safe bath",
-        "De-matting and comb-out",
-        "Sanitary & belly trim (if needed)",
-        "Nail cap inspection & trimming",
-        "Gentle eye and ear hygiene wipe"
+        "Waterless foam cleanse or calm warm cat-safe bath",
+        "Precision comb-out & gentle de-matting treatment",
+        "Sanitary & belly hygiene trim (as needed)",
+        "Nail cap inspection and precision trimming",
+        "Gentle facial and ear hygiene wipe"
       ]
     },
     {
       id: "deshed-deluxe",
-      name: "Seasonal De-Shedding Deluxe",
+      name: "Summer De-Shedding & Cooling Care",
       category: "dogs",
-      badge: "Coat Revival",
-      price: 45,
+      badge: "Sample Package",
+      price: 1199,
+      autoshipPrice: 1019,
       duration: "approx. 75 min",
-      shortDescription: "Specialized undercoat removal treatment for heavy shedding breeds (Husky, Shepherd, Golden).",
+      shortDescription: "Sample undercoat removal treatment for double-coated breeds navigating North Indian summer heat.",
       included: [
-        "Enzymatic de-shedding shampoo & conditioner",
-        "Blow-out of dense dead undercoat",
-        "Precision slicker and undercoat rake brushing",
-        "Nail trim & paw moisturiser"
+        "Enzymatic de-shedding wash & cooling conditioner",
+        "High-velocity blow-out of dead, trapped undercoat",
+        "Precision undercoat rake and slicker brush-out",
+        "Protective paw-pad balm against rough pavement",
+        "Ear sanitization & breath-freshening oral spray"
       ]
     },
     {
-      id: "addon-teeth",
-      name: "Ultrasonic Teeth Cleaning",
+      id: "addon-tick-flea",
+      name: "Botanical Anti-Tick & Flea Rinse",
       category: "addons",
-      badge: "Add-On",
-      price: 20,
+      badge: "Sample Add-on",
+      price: 399,
+      autoshipPrice: 339,
       duration: "approx. 20 min",
-      shortDescription: "Non-invasive, silent ultrasonic dental hygiene without anesthesia to reduce tartar and freshen breath.",
+      shortDescription: "Sample natural neem, eucalyptus, and lemongrass rinse to relieve itching and deter seasonal parasites.",
       included: [
-        "Silent ultrasonic plaque removal",
-        "Antimicrobial oral rinse",
-        "Breath freshening gel application"
+        "Targeted botanical anti-tick bath soak",
+        "Soothing skin-barrier coat massage",
+        "Post-rinse fine tick-comb check and reporting"
       ]
     },
     {
       id: "addon-nails-ears",
-      name: "Express Nails & Ear Care",
+      name: "Pawdicure & Paw-Pad Butter Massage",
       category: "addons",
-      badge: "Quick Walk-In",
-      price: 15,
+      badge: "Sample Add-on",
+      price: 299,
+      autoshipPrice: 254,
       duration: "approx. 15 min",
-      shortDescription: "A fast touch-up for dogs or cats needing only nail trimming, grinding, and ear sanitation.",
+      shortDescription: "Sample paw pad restoration treatment for rough concrete surfaces, plus precision nail grinding.",
       included: [
-        "Precision nail clip & smooth grind",
-        "Organic soothing paw-pad butter",
-        "Gentle ear canal clean"
+        "Precision nail clip & smooth dremel grind",
+        "Organic kokum butter and beeswax paw massage",
+        "Gentle outer ear cleansing"
       ]
     },
     {
-      id: "addon-spa-bath",
-      name: "Organic Herbal Spa Soak",
+      id: "addon-teeth",
+      name: "Enzymatic Dental Hygiene",
       category: "addons",
-      badge: "Luxury Add-On",
-      price: 18,
-      duration: "approx. 20 min",
-      shortDescription: "Chamomile and oatmeal infused soak for sensitive, itchy, or allergic skin.",
+      badge: "Sample Add-on",
+      price: 349,
+      autoshipPrice: 296,
+      duration: "approx. 15 min",
+      shortDescription: "Sample non-invasive oral hygiene to reduce plaque buildup and freshen breath.",
       included: [
-        "Warm restorative oatmeal skin soak",
-        "Moisturizing skin-barrier massage",
-        "Hypoallergenic fragrance-free rinse"
+        "Gentle plaque removal & gum hygiene wipe",
+        "Enzymatic natural oral gel application",
+        "Peppermint and green tea breath freshening mist"
       ]
     }
   ],
 
-  // Frequently Asked Questions
+  // Frequently Asked Questions (Accurate Product Stage Context)
   faqs: [
     {
-      question: "How does the pet adoption process work at PawRoute?",
-      answer: "Browse our adoptable pets online, save your favourites, and click 'Meet Pet' to submit a demo adoption inquiry. In a real-world flow, our partner shelters review your lifestyle fit, organize a 1-on-1 meet-and-greet in Tallinn, and transfer the Estonian microchip registration."
+      question: "What is PawRoute?",
+      answer: "PawRoute is an early-stage mobile-first operations and booking software platform being developed for independent mobile pet grooming businesses in India. It aims to unite customer management, pet care histories, route scheduling, and service billing into one intuitive mobile workspace."
     },
     {
-      question: "What is included in the pet adoption fee?",
-      answer: "The modest adoption fee (€40–€70) directly covers comprehensive veterinary health examinations, up-to-date vaccinations, microchipping, an EU Pet Passport, internal/external parasite treatment, and spaying/neutering for adult animals."
+      question: "Does PawRoute support both home-visit and van-based pet groomers?",
+      answer: "Yes. PawRoute is architected to support both operational models. Home-visit groomers will benefit from portable equipment packing checklists, client amenity verification, and two-wheeler route buffers. Van-based operators gain vehicle maintenance logs, water and power hookup notes, and society entry clearance coordination."
     },
     {
-      question: "Where in Estonia is PawRoute located?",
-      answer: "Our central hub and pet wellness salon is located in Tallinn at Tornimäe 5, Kesklinn, Tallinn 10145, with convenient parking and rapid access to public transit."
+      question: "Why is Chandigarh Tricity the focus of this prototype?",
+      answer: "The Chandigarh Tricity (Chandigarh, Mohali, and Panchkula) has high pet ownership rates and dense residential sector layouts, making it an ideal geographic market to pilot locality-based route clustering and mobile groomer workflows."
     },
     {
-      question: "Are your grooming products safe for sensitive skin?",
-      answer: "Yes, we exclusively use natural, certified hypoallergenic, cruelty-free shampoos and balms specially formulated for Nordic winter and summer coat conditions."
+      question: "Are the prices shown on this website real commercial rates?",
+      answer: "No. All prices shown across this prototype (e.g. ₹899, ₹1,499) are illustrative sample figures for demonstration purposes. In PawRoute 2.0, every grooming business will independently set and configure their own pricing, packages, and service areas."
     },
     {
-      question: "How long does a typical grooming session take?",
-      answer: "A standard grooming session takes between 60 and 120 minutes depending on pet size, coat condition, and chosen service."
+      question: "What is the planned AI Pet Intelligence Assistant?",
+      answer: "Our future technology vision includes an AI Pet Intelligence Assistant. It is designed to analyze historical grooming notes, breed coat characteristics, seasonal weather patterns, and pet temperaments to help groomers anticipate matting, recommend ideal de-shedding intervals, and prepare personalized care tips. Please note that this feature is currently in architectural design and planned for Phase 4."
     },
     {
-      question: "Is this website running real adoptions and bookings?",
-      answer: "Currently, PawRoute is running in Demo Mode. Adoption inquiries and salon appointments generate instant simulation receipts so you can evaluate the experience without storing personal data or charging cards."
+      question: "Does PawRoute verify veterinary records or provide clinical services?",
+      answer: "No. PawRoute is strictly an operational software platform for pet groomers. Pet health, temperament, and immunization information stored on the platform is owner-reported data intended to help groomers deliver safe, low-stress handling. PawRoute does not provide veterinary medical services or clinical verification."
     },
     {
-      question: "How do I add new adoptable pets or update grooming prices?",
-      answer: "Everything is organized into simple data files: open 'data/pets.js' to add or edit pets, and open 'data/services.js' to change salon prices or contact details in plain English!"
+      question: "What stage is PawRoute currently in?",
+      answer: "PawRoute is an early-stage software concept currently represented by this interactive frontend prototype. We are preparing to pilot the platform with early partner groomers in the Chandigarh Tricity to validate workflows before launching full production services."
     }
   ]
 };
